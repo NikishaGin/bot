@@ -1,0 +1,4142 @@
+{
+  "Строки": [
+    {
+      "id": 1,
+      "text": "Как объединить две строки в одну?",
+      "options": [
+        { "id": 1, "text": "append()", "isCorrect": false },
+        { "id": 2, "text": "combine()", "isCorrect": false },
+        { "id": 3, "text": "concat()", "isCorrect": true },
+        { "id": 4, "text": "join()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой метод используется для преобразования строки в верхний регистр?",
+      "options": [
+        { "id": 1, "text": "toUpperCase()", "isCorrect": true },
+        { "id": 2, "text": "toUpper()", "isCorrect": false },
+        { "id": 3, "text": "uppercase()", "isCorrect": false },
+        { "id": 4, "text": "upCase()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какой метод используется для извлечения части строки?",
+      "options": [
+        { "id": 1, "text": "extract()", "isCorrect": false },
+        { "id": 2, "text": "substring()", "isCorrect": true },
+        { "id": 3, "text": "subStr()", "isCorrect": false },
+        { "id": 4, "text": "getPart()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Чему будет равно значение переменной `sum`?",
+      "image": "./pictures/string/string2.png",
+      "options": [
+        { "id": 1, "text": "105", "isCorrect": true },
+        { "id": 2, "text": "\"105\"", "isCorrect": false },
+        { "id": 3, "text": "TypeError", "isCorrect": false },
+        { "id": 4, "text": "\"10*10+5\"", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Каким будет результат?",
+      "image": "./pictures/string/string4.png",
+      "options": [
+        { "id": 1, "text": "TypeError: not a function", "isCorrect": false },
+        { "id": 2, "text": "SyntaxError", "isCorrect": false },
+        { "id": 3, "text": "undefined", "isCorrect": false },
+        { "id": 4, "text": "\"Just give Lydia pizza already!\"", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Каким будет результат?",
+      "image": "./pictures/string/string5.png",
+      "options": [
+        { "id": 1, "text": "[L, y, d, i, a]", "isCorrect": true },
+        { "id": 2, "text": "[Lydia]", "isCorrect": false },
+        { "id": 3, "text": "[[], Lydia]", "isCorrect": false },
+        { "id": 4, "text": "[[L, y, d, i, a]]", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/string/string6.png",
+      "options": [
+        { "id": 1, "text": "\"\"\"", "isCorrect": false },
+        { "id": 2, "text": "\"I\"", "isCorrect": true },
+        { "id": 3, "text": "SyntaxError", "isCorrect": false },
+        { "id": 4, "text": "undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что вернёт выражение 'hello'.charAt(1)?",
+      "options": [
+        { "id": 1, "text": "h", "isCorrect": false },
+        { "id": 2, "text": "e", "isCorrect": true },
+        { "id": 3, "text": "l", "isCorrect": false },
+        { "id": 4, "text": "o", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой метод проверяет, заканчивается ли строка определённой подстрокой?",
+      "options": [
+        { "id": 1, "text": "finishesWith()", "isCorrect": false },
+        { "id": 2, "text": "isEnd()", "isCorrect": false },
+        { "id": 3, "text": "ends()", "isCorrect": false },
+        { "id": 4, "text": "endsWith()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Что вернёт выражение 'JavaScript'.substring(4, 10)?",
+      "options": [
+        { "id": 1, "text": "cript", "isCorrect": false },
+        { "id": 2, "text": "JavaSc", "isCorrect": false },
+        { "id": 3, "text": "aScript", "isCorrect": true },
+        { "id": 4, "text": "Scri", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой метод можно использовать для замены части строки?",
+      "options": [
+        { "id": 1, "text": "substitute()", "isCorrect": false },
+        { "id": 2, "text": "replace()", "isCorrect": true },
+        { "id": 3, "text": "change()", "isCorrect": false },
+        { "id": 4, "text": "update()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой метод преобразует строку в массив символов?",
+      "options": [
+        { "id": 1, "text": "split()", "isCorrect": true },
+        { "id": 2, "text": "array()", "isCorrect": false },
+        { "id": 3, "text": "toArray()", "isCorrect": false },
+        { "id": 4, "text": "chars()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой результат даст выражение 'JavaScript'.slice(0, 4)?",
+      "options": [
+        { "id": 1, "text": "avaS", "isCorrect": false },
+        { "id": 2, "text": "Java", "isCorrect": true },
+        { "id": 3, "text": "cript", "isCorrect": false },
+        { "id": 4, "text": "Jav", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой метод возвращает строку в нижнем регистре?",
+      "options": [
+        { "id": 1, "text": "toLowerCase()", "isCorrect": true },
+        { "id": 2, "text": "lower()", "isCorrect": false },
+        { "id": 3, "text": "downCase()", "isCorrect": false },
+        { "id": 4, "text": "toLower()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой метод используется для удаления пробелов в начале и в конце строки?",
+      "options": [
+        { "id": 1, "text": "strip()", "isCorrect": false },
+        { "id": 2, "text": "trim()", "isCorrect": true },
+        { "id": 3, "text": "removeSpaces()", "isCorrect": false },
+        { "id": 4, "text": "cutSpaces()", "isCorrect": false }
+      ]
+    }
+  ],
+  "Массивы": [
+    {
+      "id": 1,
+      "text": "Каким будет результат выполнения данных операций?",
+      "image": "./pictures/array/array1.png",
+      "options": [
+        { "id": 1, "text": "false true false true", "isCorrect": false },
+        { "id": 2, "text": "false true true true", "isCorrect": false },
+        { "id": 3, "text": "true true false true", "isCorrect": true },
+        { "id": 4, "text": "true true true true", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой метод используется для добавления одного или нескольких элементов в конец массива?",
+      "options": [
+        { "id": 1, "text": "shift()", "isCorrect": false },
+        { "id": 2, "text": "pop()", "isCorrect": false },
+        { "id": 3, "text": "concat()", "isCorrect": false },
+        { "id": 4, "text": "push()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/array/array2.png",
+      "options": [
+        { "id": 1, "text": "[1, 2, 3, 7 x null, 11]", "isCorrect": false },
+        { "id": 2, "text": "[1, 2, 3, 11]", "isCorrect": false },
+        { "id": 3, "text": "[1, 2, 3, 7 x empty, 11]", "isCorrect": true },
+        { "id": 4, "text": "SyntaxError", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Каким будет результат?",
+      "image": "./pictures/array/array3.png",
+      "options": [
+        { "id": 1, "text": "[1, 2, 0, 1, 2, 3]", "isCorrect": true },
+        { "id": 2, "text": "[0, 1, 2, 3, 1, 2]", "isCorrect": false },
+        { "id": 3, "text": "[6, 1, 2]", "isCorrect": false },
+        { "id": 4, "text": "[1, 2, 6]", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой метод удаляет первый элемент из массива и возвращает его значение?",
+      "options": [
+        { "id": 1, "text": "shift()", "isCorrect": true },
+        { "id": 2, "text": "unshift()", "isCorrect": false },
+        { "id": 3, "text": "pop()", "isCorrect": false },
+        { "id": 4, "text": "slice()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Каким будет результат?",
+      "image": "./pictures/array/array4.png",
+      "options": [
+        { "id": 1, "text": "[]", "isCorrect": false },
+        { "id": 2, "text": "[ 3 x empty ]", "isCorrect": false },
+        { "id": 3, "text": "[null, null, null]", "isCorrect": false },
+        { "id": 4, "text": "[undefined, undefined, undefined]", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/array/array5.png",
+      "options": [
+        { "id": 1, "text": "1", "isCorrect": true },
+        { "id": 2, "text": "[1, 2, 3, 4, 5]", "isCorrect": false },
+        { "id": 3, "text": "[[1, 2, 3, 4, 5]]", "isCorrect": false },
+        { "id": 4, "text": "[1]", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/array/array6.png",
+      "options": [
+        { "id": 1, "text": "1 2, 3 3 и 6 4", "isCorrect": false },
+        { "id": 2, "text": "1 2, 2 3 и 3 4", "isCorrect": false },
+        { "id": 3, "text": "1 2, undefined 3 и undefined 4", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/array/array7.png",
+      "options": [
+        { "id": 1, "text": "['apple', 'banana']", "isCorrect": false },
+        { "id": 2, "text": "2", "isCorrect": true },
+        { "id": 3, "text": "true", "isCorrect": false },
+        { "id": 4, "text": "undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой метод объединяет все элементы массива в строку?",
+      "options": [
+        { "id": 1, "text": "concat()", "isCorrect": false },
+        { "id": 2, "text": "join()", "isCorrect": true },
+        { "id": 3, "text": "toString()", "isCorrect": false },
+        { "id": 4, "text": "slice()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/array/array8.png",
+      "options": [
+        { "id": 1, "text": "[1, 2, 3, 4, 5]", "isCorrect": false },
+        { "id": 2, "text": "[1, 2, 3, 5]", "isCorrect": false },
+        { "id": 3, "text": "[1, 2, 3, 4]", "isCorrect": false },
+        { "id": 4, "text": "Error", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой метод возвращает новый массив, содержащий часть исходного массива?",
+      "options": [
+        { "id": 1, "text": "splice()", "isCorrect": false },
+        { "id": 2, "text": "slice()", "isCorrect": true },
+        { "id": 3, "text": "split()", "isCorrect": false },
+        { "id": 4, "text": "copy()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой из этих методов модифицирует исходный массив?",
+      "image": "./pictures/array/array9.png",
+      "options": [
+        { "id": 1, "text": "All of them", "isCorrect": false },
+        { "id": 2, "text": "map reduce slice splice", "isCorrect": false },
+        { "id": 3, "text": "map slice splice", "isCorrect": false },
+        { "id": 4, "text": "splice", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/array/array10.png",
+      "options": [
+        { "id": 1, "text": "1", "isCorrect": false },
+        { "id": 2, "text": "2", "isCorrect": false },
+        { "id": 3, "text": "3", "isCorrect": true },
+        { "id": 4, "text": "4", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой метод проверяет, удовлетворяют ли все элементы массива условию функции?",
+      "options": [
+        { "id": 1, "text": "every()", "isCorrect": true },
+        { "id": 2, "text": "some()", "isCorrect": false },
+        { "id": 3, "text": "find()", "isCorrect": false },
+        { "id": 4, "text": "filter()", "isCorrect": false }
+      ]
+    }
+  ],
+  "Объекты": [
+    {
+      "id": 1,
+      "text": "Какой метод возвращает строку с JSON-представлением объекта?",
+      "options": [
+        { "id": 1, "text": "JSON.parse()", "isCorrect": false },
+        { "id": 2, "text": "JSON.stringify()", "isCorrect": true },
+        { "id": 3, "text": "Object.toString()", "isCorrect": false },
+        { "id": 4, "text": "JSON.encode()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Что НЕ является валидным?",
+      "image": "./pictures/object/object2.png",
+      "options": [
+        { "id": 1, "text": "mouse.bird.size", "isCorrect": true },
+        { "id": 2, "text": "mouse[bird.size]", "isCorrect": false },
+        { "id": 3, "text": "mouse[bird[\"size\"]]", "isCorrect": false },
+        { "id": 4, "text": "Bce вapиaнты вaлидны", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/object/object3.png",
+      "options": [
+        { "id": 1, "text": "Hello", "isCorrect": true },
+        { "id": 2, "text": "Hey!", "isCorrect": false },
+        { "id": 3, "text": "undefined", "isCorrect": false },
+        { "id": 4, "text": "ReferenceError", "isCorrect": false },
+        { "id": 5, "text": "TypeError", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой метод проверяет, является ли значение объектом?",
+      "options": [
+        { "id": 1, "text": "isObject()", "isCorrect": false },
+        { "id": 2, "text": "typeof obj === 'object'", "isCorrect": true },
+        { "id": 3, "text": "Object.isObject()", "isCorrect": false },
+        { "id": 4, "text": "checkObject()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/object/object5.png",
+      "options": [
+        { "id": 1, "text": "ReferenceError", "isCorrect": false },
+        { "id": 2, "text": "undefined", "isCorrect": false },
+        { "id": 3, "text": "{}", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Все объекты имеют прототипы",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой метод проверяет наличие свойства в объекте?",
+      "options": [
+        { "id": 1, "text": "contains()", "isCorrect": false },
+        { "id": 2, "text": "in()", "isCorrect": false },
+        { "id": 3, "text": "exists()", "isCorrect": false },
+        { "id": 4, "text": "hasOwnProperty()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/object/object7.png",
+      "options": [
+        { "id": 1, "text": "{ a: \"one\", b: \"two\" }", "isCorrect": false },
+        { "id": 2, "text": "{ b: \"two\", a: \"three\" }", "isCorrect": false },
+        { "id": 3, "text": "{ a: \"three\", b: \"two\" }", "isCorrect": true },
+        { "id": 4, "text": "SyntaxError", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/object/object8.png",
+      "options": [
+        { "id": 1, "text": "123", "isCorrect": false },
+        { "id": 2, "text": "456", "isCorrect": true },
+        { "id": 3, "text": "undefined", "isCorrect": false },
+        { "id": 4, "text": "ReferenceError", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Каким будет результат?",
+      "image": "./pictures/object/object9.png",
+      "options": [
+        { "id": 1, "text": "null", "isCorrect": false },
+        { "id": 2, "text": "[null]", "isCorrect": false },
+        { "id": 3, "text": "[{}]", "isCorrect": false },
+        { "id": 4, "text": "[{ name: \"Lydia\" }]", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой метод создаёт новый объект на основе прототипа?",
+      "options": [
+        { "id": 1, "text": "Object.create()", "isCorrect": true },
+        { "id": 2, "text": "Object.assign()", "isCorrect": false },
+        { "id": 3, "text": "Object.clone()", "isCorrect": false },
+        { "id": 4, "text": "Object.prototype()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Каким будет результат?",
+      "image": "./pictures/object/object10.png",
+      "options": [
+        { "id": 1, "text": "{ name: Lydia }, { age: 21 }", "isCorrect": false },
+        { "id": 2, "text": "Lydia, 21", "isCorrect": false },
+        { "id": 3, "text": "name, age", "isCorrect": true },
+        { "id": 4, "text": "[name, Lydia], [age, 21]", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/object/object11.png",
+      "options": [
+        { "id": 1, "text": "{admin: true, name: Lydia, age: 21}", "isCorrect": true },
+        { "id": 2, "text": "{admin: true, user: [Lydia, 21]}", "isCorrect": false },
+        { "id": 3, "text": "{admin: true}", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Глобальный контекст исполнения создает две вещи: глобальный объект и this",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой метод объединяет свойства двух объектов?",
+      "options": [
+        { "id": 1, "text": "Object.join()", "isCorrect": false },
+        { "id": 2, "text": "Object.merge()", "isCorrect": false },
+        { "id": 3, "text": "Object.assign()", "isCorrect": true },
+        { "id": 4, "text": "Object.concat()", "isCorrect": false }
+      ]
+    }
+  ],
+  "Функции": [
+    {
+      "id": 1,
+      "text": "Что вернёт функция, если в её теле нет оператора return?",
+      "options": [
+        { "id": 1, "text": "undefined", "isCorrect": true },
+        { "id": 2, "text": "null", "isCorrect": false },
+        { "id": 3, "text": "0", "isCorrect": false },
+        { "id": 4, "text": "Пустую строку", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/function/function1.png",
+      "options": [
+        { "id": 1, "text": "Lydia и undefined", "isCorrect": false },
+        { "id": 2, "text": "Lydia и ReferenceError", "isCorrect": false },
+        { "id": 3, "text": "ReferenceError и 21", "isCorrect": false },
+        { "id": 3, "text": "undefined и ReferenceError", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/function/function13.png",
+      "options": [
+        { "id": 1, "text": "4 5 6", "isCorrect": true },
+        { "id": 2, "text": "6 5 4", "isCorrect": false },
+        { "id": 3, "text": "4 function function", "isCorrect": false },
+        { "id": 4, "text": "undefined undefined 6", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Что произойдет?",
+      "image": "./pictures/function/function2.png",
+      "options": [
+        { "id": 1, "text": "SyntaxError.", "isCorrect": false },
+        { "id": 2, "text": "undefined", "isCorrect": false },
+        { "id": 3, "text": "ReferenceError", "isCorrect": false },
+        { "id": 4, "text": "Hичeгo, вcё в пopядкe!", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/function/function3.png",
+      "options": [
+        { "id": 1, "text": "TypeError", "isCorrect": true },
+        { "id": 2, "text": "SyntaxError", "isCorrect": false },
+        { "id": 3, "text": "Lydia Hallie", "isCorrect": false },
+        { "id": 4, "text": "undefined undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Каким будет результат?",
+      "image": "./pictures/function/function4.png",
+      "options": [
+        { "id": 1, "text": "NaN", "isCorrect": false },
+        { "id": 2, "text": "TypeError", "isCorrect": false },
+        { "id": 3, "text": "\"12\"", "isCorrect": true },
+        { "id": 4, "text": "3", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Что выведется в консоли при вызове функции?",
+      "image": "./pictures/function/function5.png",
+      "options": [
+        { "id": 1, "text": "\"number\"", "isCorrect": false },
+        { "id": 2, "text": "\"array\"", "isCorrect": false },
+        { "id": 3, "text": "\"object\"", "isCorrect": true },
+        { "id": 4, "text": "\"NaN\"", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что выведется в консоли при вызове функции с использованием строгого режима?",
+      "image": "./pictures/function/function6.png",
+      "options": [
+        { "id": 1, "text": "21", "isCorrect": false },
+        { "id": 2, "text": "undefined", "isCorrect": false },
+        { "id": 3, "text": "ReferenceError", "isCorrect": true },
+        { "id": 4, "text": "TypeError", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Каким будет результат?",
+      "image": "./pictures/function/function7.png",
+      "options": [
+        { "id": 1, "text": "First Second Third", "isCorrect": false },
+        { "id": 2, "text": "First Third Second", "isCorrect": true },
+        { "id": 3, "text": "Second First Third", "isCorrect": false },
+        { "id": 4, "text": "Second Third First", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Каким будет результат?",
+      "image": "./pictures/function/function8.png",
+      "options": [
+        { "id": 1, "text": "\"object\"", "isCorrect": false },
+        { "id": 2, "text": "\"number\"", "isCorrect": true },
+        { "id": 3, "text": "\"function\"", "isCorrect": false },
+        { "id": 4, "text": "\"undefined\"", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/function/function9.png",
+      "options": [
+        { "id": 1, "text": "1 undefined 2", "isCorrect": true },
+        { "id": 2, "text": "undefined undefined undefined", "isCorrect": false },
+        { "id": 3, "text": "1 1 2", "isCorrect": false },
+        { "id": 4, "text": "1 undefined undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Что возвращает метод setInterval в браузере?",
+      "image": "./pictures/function/function10.png",
+      "options": [
+        { "id": 1, "text": "yникaльный id", "isCorrect": true },
+        { "id": 2, "text": "миллиceкyнды", "isCorrect": false },
+        { "id": 3, "text": "пepeдaннyю фyнкцию", "isCorrect": false },
+        { "id": 4, "text": "undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Каким будет результат?",
+      "image": "./pictures/function/function11.png",
+      "options": [
+        { "id": 1, "text": "[0, 10], [10, 20]", "isCorrect": false },
+        { "id": 2, "text": "20, 20", "isCorrect": false },
+        { "id": 3, "text": "10, 20", "isCorrect": true },
+        { "id": 4, "text": "0, 10 and 10, 20", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Каким будет результат?",
+      "image": "./pictures/function/function12.png",
+      "options": [
+        { "id": 1, "text": "{ name: \"Lydia\" }, \"1997\"", "isCorrect": true },
+        { "id": 2, "text": "{ name: \"Sarah\" }, \"1998\"", "isCorrect": false },
+        { "id": 3, "text": "{ name: \"Lydia\" }, \"1998\"", "isCorrect": false },
+        { "id": 4, "text": "{ name: \"Sarah\" }, \"1997\"", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Что произойдёт, если функция в JavaScript вызовет саму себя?",
+      "options": [
+        { "id": 1, "text": "Ошибка выполнения", "isCorrect": false },
+        { "id": 2, "text": "Рекурсия", "isCorrect": true },
+        { "id": 3, "text": "Замыкание", "isCorrect": false },
+        { "id": 4, "text": "Вызовет bind()", "isCorrect": false }
+      ]
+    }
+  ],
+  "Замыкания": [
+    {
+      "id": 1,
+      "text": "Что нужно для создания замыкания?",
+      "options": [
+        { "id": 1, "text": "Стрелочная функция", "isCorrect": false },
+        { "id": 2, "text": "Метод объекта", "isCorrect": false },
+        { "id": 3, "text": "Конструктор", "isCorrect": false },
+        { "id": 4, "text": "Функция в функции", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой доступ имеют функции в замыкании?",
+      "options": [
+        { "id": 1, "text": "K внeшним пeрeмeнным", "isCorrect": true },
+        { "id": 2, "text": "Только к аргумента", "isCorrect": false },
+        { "id": 3, "text": "Только к this", "isCorrect": false },
+        { "id": 4, "text": "Нет доступа", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Можно ли замыкание использовать для создания приватных переменных?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false },
+        { "id": 3, "text": "Тoлькo для фyнкций", "isCorrect": false },
+        { "id": 4, "text": "Тoлькo для oбъeктoв", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Что будет выведено в консоль?",
+      "image": "./pictures/closure/closure1.png",
+      "options": [
+        { "id": 1, "text": "0", "isCorrect": false },
+        { "id": 2, "text": "5", "isCorrect": true },
+        { "id": 3, "text": "undefined", "isCorrect": false },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Что произойдёт с внешними переменными в замыкании?",
+      "options": [
+        { "id": 1, "text": "Удалятся", "isCorrect": false },
+        { "id": 2, "text": "Сохранятся в памяти", "isCorrect": true },
+        { "id": 3, "text": "Станут null", "isCorrect": false },
+        { "id": 4, "text": "Не сохранятся", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Что будет выведено в консоль?",
+      "image": "./pictures/closure/closure2.png",
+      "options": [
+        { "id": 1, "text": "0 0", "isCorrect": false },
+        { "id": 2, "text": "0 1", "isCorrect": false },
+        { "id": 3, "text": "1 1", "isCorrect": false },
+        { "id": 4, "text": "1 2", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Как замыкание влияет на область видимости?",
+      "options": [
+        { "id": 1, "text": "Ограничивает", "isCorrect": false },
+        { "id": 2, "text": "Не влияет", "isCorrect": false },
+        { "id": 3, "text": "Расширяет", "isCorrect": true },
+        { "id": 4, "text": "Создаёт глобальную", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что выведет следующий код?",
+      "image": "./pictures/closure/closure3.png",
+      "options": [
+        { "id": 1, "text": "5", "isCorrect": false },
+        { "id": 2, "text": "10", "isCorrect": true },
+        { "id": 3, "text": "undefined", "isCorrect": false },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Как замыкание помогает в инкапсуляции данных?",
+      "options": [
+        { "id": 1, "text": "Удаляет данные", "isCorrect": false },
+        { "id": 2, "text": "Копирует данные", "isCorrect": false },
+        { "id": 3, "text": "Скрывает данные", "isCorrect": true },
+        { "id": 4, "text": "Обновляет данные", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Что будет выведено в консоль при следующем коде?",
+      "image": "./pictures/closure/closure4.png",
+      "options": [
+        { "id": 1, "text": "15 25", "isCorrect": true },
+        { "id": 2, "text": "15 15", "isCorrect": false },
+        { "id": 3, "text": "5 5", "isCorrect": false },
+        { "id": 4, "text": "10 20", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой эффект оказывает замыкание на память?",
+      "options": [
+        { "id": 1, "text": "Сoхрaняeт пeрeмeнныe", "isCorrect": true },
+        { "id": 2, "text": "Освобождает память", "isCorrect": false },
+        { "id": 3, "text": "Увеличивает this", "isCorrect": false },
+        { "id": 4, "text": "Удаляет переменные", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Как замыкания работают с `setTimeout`?",
+      "options": [
+        { "id": 1, "text": "Сохраняют значение", "isCorrect": false },
+        { "id": 2, "text": "Создают новый стек", "isCorrect": false },
+        { "id": 3, "text": "Игнорируют порядок", "isCorrect": false },
+        { "id": 4, "text": "Нe сoхрaняют кoнтeкcт", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое преимущество использования замыканий?",
+      "options": [
+        { "id": 1, "text": "Ускopeниe", "isCorrect": false },
+        { "id": 2, "text": "Изoляция дaнныx", "isCorrect": true },
+        { "id": 3, "text": "Oчиcткa пaмяти", "isCorrect": false },
+        { "id": 4, "text": "Работа с this", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Что произойдёт, если переменная в замыкании не используется?",
+      "options": [
+        { "id": 1, "text": "Ocтaнeтcя в пaмяти", "isCorrect": false },
+        { "id": 2, "text": "Cтaнeт глoбaльнoй", "isCorrect": false },
+        { "id": 3, "text": "Удалится", "isCorrect": true },
+        { "id": 4, "text": "Станет null", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Как предотвратить утечку памяти в замыкании?",
+      "options": [
+        { "id": 1, "text": "Иcпoльзoвaть cтpeлки", "isCorrect": false },
+        { "id": 2, "text": "Coздaвaть глoбaльныe", "isCorrect": false },
+        { "id": 3, "text": "Удaлять ccылки", "isCorrect": true },
+        { "id": 4, "text": "Пpимeнять bind", "isCorrect": false }
+      ]
+    }
+  ],
+  "ООП": [
+    {
+      "id": 1,
+      "text": "Как создать класс в ES6?",
+      "options": [
+        { "id": 1, "text": "function MyClass()", "isCorrect": false },
+        { "id": 2, "text": "class MyClass {}", "isCorrect": true },
+        { "id": 3, "text": "var MyClass = () => {}", "isCorrect": false },
+        { "id": 4, "text": "MyClass: function () {}", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Что такое `this` в методе объекта?",
+      "options": [
+        { "id": 1, "text": "Ccылкa нa oбъeкт", "isCorrect": true },
+        { "id": 2, "text": "Глoбaльный oбъeкт", "isCorrect": false },
+        { "id": 3, "text": "Фyнкция oбрaбoтчик", "isCorrect": false },
+        { "id": 4, "text": "Стaтичecкoe знaчeниe", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Как создать приватное свойство в классе?",
+      "options": [
+        { "id": 1, "text": "С помощью #", "isCorrect": true },
+        { "id": 2, "text": "С помощью _", "isCorrect": false },
+        { "id": 3, "text": "С помощью closure", "isCorrect": false },
+        { "id": 4, "text": "С помощью let", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Каким будет результат?",
+      "image": "./pictures/OOP/oop1.png",
+      "options": [
+        { "id": 1, "text": "orange", "isCorrect": false },
+        { "id": 2, "text": "purple", "isCorrect": false },
+        { "id": 3, "text": "green", "isCorrect": false },
+        { "id": 4, "text": "TypeError", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/OOP/oop2.png",
+      "options": [
+        { "id": 1, "text": "\"class\"", "isCorrect": false },
+        { "id": 2, "text": "\"function\"", "isCorrect": false },
+        { "id": 3, "text": "\"object\"", "isCorrect": true },
+        { "id": 4, "text": "\"string\"", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Что такое полиморфизм в ООП?",
+      "options": [
+        { "id": 1, "text": "Hacлeдoвaниe", "isCorrect": false },
+        { "id": 2, "text": "Paзныe дeйcтвия", "isCorrect": true },
+        { "id": 3, "text": "Coздaниe экзeмпляpoв", "isCorrect": false },
+        { "id": 4, "text": "Пpeoбpaзoвaниe типoв", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/OOP/oop3.png",
+      "options": [
+        { "id": 1, "text": "\"Lydia\"", "isCorrect": false },
+        { "id": 2, "text": "\"Sarah\"", "isCorrect": true },
+        { "id": 3, "text": "Error: cannot redeclare Person", "isCorrect": false },
+        { "id": 4, "text": "SyntaxError", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/OOP/oop4.png",
+      "options": [
+        { "id": 1, "text": "0", "isCorrect": false },
+        { "id": 2, "text": "1", "isCorrect": false },
+        { "id": 3, "text": "2", "isCorrect": false },
+        { "id": 4, "text": "3", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Что такое абстракция в ООП?",
+      "options": [
+        { "id": 1, "text": "Cкpытиe дeтaлeй", "isCorrect": true },
+        { "id": 2, "text": "Пepeдaчa мeтoдoв", "isCorrect": false },
+        { "id": 3, "text": "Coздaниe экзeмпляpoв", "isCorrect": false },
+        { "id": 4, "text": "Hacлeдoвaниe cвoйcтв", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/OOP/oop5.png",
+      "options": [
+        { "id": 1, "text": "10", "isCorrect": false },
+        { "id": 2, "text": "11", "isCorrect": false },
+        { "id": 3, "text": "undefined", "isCorrect": false },
+        { "id": 4, "text": "SyntaxError", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/OOP/oop8.png",
+      "options": [
+        { "id": 1, "text": "Added", "isCorrect": false },
+        { "id": 2, "text": "Accessed", "isCorrect": false },
+        { "id": 3, "text": "Added Accessed", "isCorrect": true },
+        { "id": 4, "text": "B лoг ничeгo нe пoпaдёт", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/OOP/oop6.png",
+      "options": [
+        { "id": 1, "text": "I'm pink. 🌸", "isCorrect": false },
+        { "id": 2, "text": "I'm pink. 🌸 I'm a bird. 🦢", "isCorrect": true },
+        { "id": 3, "text": "I'm a bird. 🦢 I'm pink. 🌸", "isCorrect": false },
+        { "id": 4, "text": "Nothing, we didn't call any method", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Как происходит наследование в ES6?",
+      "options": [
+        { "id": 1, "text": "С помощью Object.create", "isCorrect": false },
+        { "id": 2, "text": "С помощью extends", "isCorrect": true },
+        { "id": 3, "text": "С помощью new", "isCorrect": false },
+        { "id": 4, "text": "С помощью super", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Что такое инкапсуляция?",
+      "options": [
+        { "id": 1, "text": "Cкрытиe дaнныx", "isCorrect": true },
+        { "id": 2, "text": "Coздaниe oбъeктoв", "isCorrect": false },
+        { "id": 3, "text": "Нacлeдoвaниe cвoйcтв", "isCorrect": false },
+        { "id": 4, "text": "Динaмичecкoe coздaниe", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "С помощью какого конструктора мы можем успешно расширить класс Dog?",
+      "image": "./pictures/OOP/oop7.png",
+      "options": [
+        { "id": 1, "text": "1", "isCorrect": false },
+        { "id": 2, "text": "2", "isCorrect": true },
+        { "id": 3, "text": "3", "isCorrect": false },
+        { "id": 4, "text": "4", "isCorrect": false }
+      ]
+    }
+  ],
+  "Promise": [
+    {
+      "id": 1,
+      "text": "Как создать новый промис?",
+      "options": [
+        { "id": 1, "text": "new Promise()", "isCorrect": true },
+        { "id": 2, "text": "Promise.create()", "isCorrect": false },
+        { "id": 3, "text": "Promise.init()", "isCorrect": false },
+        { "id": 4, "text": "Promise.start()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Что делает метод `then()`?",
+      "options": [
+        { "id": 1, "text": "Oбрaбaтывaeт рeзyльтaт", "isCorrect": true },
+        { "id": 2, "text": "Создает промис", "isCorrect": false },
+        { "id": 3, "text": "Ожидает ошибку", "isCorrect": false },
+        { "id": 4, "text": "Закрывает промис", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какая информация будет выведена в лог?",
+      "image": "./pictures/promise/promise9.png",
+      "options": [
+        { "id": 1, "text": "Peзyльтaт мeтoдa fetch", "isCorrect": false },
+        { "id": 2, "text": "Peзyльтaт втoрoгo fetch", "isCorrect": false },
+        { "id": 3, "text": "Peзyльтaт в callback .then()", "isCorrect": true },
+        { "id": 4, "text": "Всегда будет undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой метод промисов позволяет запускать код после их завершения?",
+      "options": [
+        { "id": 1, "text": "Promise.done()", "isCorrect": false },
+        { "id": 2, "text": "finally()", "isCorrect": true },
+        { "id": 3, "text": "complete()", "isCorrect": false },
+        { "id": 4, "text": "finish()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Каким будет результат?",
+      "image": "./pictures/promise/promise4.png",
+      "options": [
+        { "id": 1, "text": "\"один\"", "isCorrect": false },
+        { "id": 2, "text": "\"два\"", "isCorrect": true },
+        { "id": 3, "text": "\"два\" \"один\"", "isCorrect": false },
+        { "id": 4, "text": "\"один\" \"два\"", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Что возвращает `await`?",
+      "options": [
+        { "id": 1, "text": "Результат промиса", "isCorrect": true },
+        { "id": 2, "text": "Промис", "isCorrect": false },
+        { "id": 3, "text": "Объект", "isCorrect": false },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой будет вывод?",
+      "image": "./pictures/promise/promise6.png",
+      "options": [
+        { "id": 1, "text": "I made it!", "isCorrect": false },
+        { "id": 2, "text": "Promise {<resolved>: I made it!}", "isCorrect": false },
+        { "id": 3, "text": "Promise {<pending>}", "isCorrect": true },
+        { "id": 4, "text": "undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Чему равно значение?",
+      "image": "./pictures/promise/promise7.png",
+      "options": [
+        { "id": 1, "text": "5", "isCorrect": false },
+        { "id": 2, "text": "Promise {<pending>: 5}", "isCorrect": false },
+        { "id": 3, "text": "Promise {<fulfilled>: 5}", "isCorrect": true },
+        { "id": 4, "text": "Error", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Что произойдет, если вызвать `resolve()` внутри `catch`?",
+      "options": [
+        { "id": 1, "text": "Promise пepeйдeт в fulfilled", "isCorrect": true },
+        { "id": 2, "text": "Promise оcтaнeтcя rejected", "isCorrect": false },
+        { "id": 3, "text": "Бyдeт oшибкa", "isCorrect": false },
+        { "id": 4, "text": "Promise yдaлитcя", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/promise/promise8.png",
+      "options": [
+        { "id": 1, "text": "Woah some cool data", "isCorrect": false },
+        { "id": 2, "text": "Oh finally!", "isCorrect": false },
+        { "id": 3, "text": "Oops didn't work Oh finally!", "isCorrect": false },
+        { "id": 4, "text": "Woah some cool data Oh finally!", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой метод возвращает массив промисов?",
+      "options": [
+        { "id": 1, "text": "Promise.race()", "isCorrect": false },
+        { "id": 2, "text": "Promise.any()", "isCorrect": false },
+        { "id": 3, "text": "Promise.settled()", "isCorrect": false },
+        { "id": 4, "text": "Promise.all()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Что возвращает `Promise.any()`?",
+      "options": [
+        { "id": 1, "text": "Пeрвый ycпeшный прoмиc", "isCorrect": true },
+        { "id": 2, "text": "Все результаты", "isCorrect": false },
+        { "id": 3, "text": "Ошибка", "isCorrect": false },
+        { "id": 4, "text": "Массив ошибок", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой метод используется для преобразования нескольких промисов в один?",
+      "options": [
+        { "id": 1, "text": "Promise.merge()", "isCorrect": false },
+        { "id": 2, "text": "Promise.allSettled()", "isCorrect": true },
+        { "id": 3, "text": "Promise.collect()", "isCorrect": false },
+        { "id": 4, "text": "Promise.combine()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Что вернет функция с `async`, если в ней нет `return`?",
+      "options": [
+        { "id": 1, "text": "undefined", "isCorrect": false },
+        { "id": 2, "text": "Promise<void>", "isCorrect": true },
+        { "id": 3, "text": "null", "isCorrect": false },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой будет результат, если `await` используется с rejected промисом без `try...catch`?",
+      "options": [
+        { "id": 1, "text": "Пpoмиc rejected", "isCorrect": true },
+        { "id": 2, "text": "undefined", "isCorrect": false },
+        { "id": 3, "text": "Promise resolved", "isCorrect": false },
+        { "id": 4, "text": "Oшибкa нe пoймaнa", "isCorrect": false }
+      ]
+    }
+  ],
+  "Циклы, логические операторы": [
+    {
+      "id": 1,
+      "text": "Какой оператор прерывает цикл?",
+      "options": [
+        { "id": 1, "text": "break", "isCorrect": true },
+        { "id": 2, "text": "continue", "isCorrect": false },
+        { "id": 3, "text": "return", "isCorrect": false },
+        { "id": 4, "text": "exit", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/cycles/cycles1.png",
+      "options": [
+        { "id": 1, "text": "0 1 2 и 0 1 2", "isCorrect": false },
+        { "id": 2, "text": "0 1 2 и 3 3 3", "isCorrect": false },
+        { "id": 3, "text": "3 3 3 и 0 1 2", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какой цикл не работает с асинхронными операциями?",
+      "options": [
+        { "id": 1, "text": "for", "isCorrect": true },
+        { "id": 2, "text": "forEach", "isCorrect": false },
+        { "id": 3, "text": "for...of", "isCorrect": false },
+        { "id": 4, "text": "while", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/cycles/cycles3.png",
+      "options": [
+        { "id": 1, "text": "1 2", "isCorrect": false },
+        { "id": 2, "text": "1 2 3", "isCorrect": false },
+        { "id": 3, "text": "1 2 4", "isCorrect": true },
+        { "id": 4, "text": "1 3 4", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Что делает оператор `continue`?",
+      "options": [
+        { "id": 1, "text": "Прoпycкaeт итeрaцию", "isCorrect": true },
+        { "id": 2, "text": "Выxoдит из циклa", "isCorrect": false },
+        { "id": 3, "text": "Вoзврaщaeт знaчeниe", "isCorrect": false },
+        { "id": 4, "text": "Oжидaeт зaвeршeниe", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какое значение будет на выходе?",
+      "image": "./pictures/cycles/cycles4.png",
+      "options": [
+        { "id": 1, "text": "false null []", "isCorrect": false },
+        { "id": 2, "text": "null \"\" true", "isCorrect": false },
+        { "id": 3, "text": "{} \"\" []", "isCorrect": true },
+        { "id": 4, "text": "null null true", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Что будет на выходе?",
+      "image": "./pictures/cycles/cycles5.png",
+      "options": [
+        { "id": 1, "text": "false true", "isCorrect": false },
+        { "id": 2, "text": "true false", "isCorrect": false },
+        { "id": 3, "text": "false false", "isCorrect": true },
+        { "id": 4, "text": "true true", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/cycles/cycles6.png",
+      "options": [
+        { "id": 1, "text": "1 и false", "isCorrect": true },
+        { "id": 2, "text": "false и NaN", "isCorrect": false },
+        { "id": 3, "text": "false и false", "isCorrect": false }
+       ]
+    },
+    {
+      "id": 9,
+      "text": "Что будет в консоли?",
+      "image": "./pictures/cycles/cycles7.png",
+      "options": [
+        { "id": 1, "text": "1 1 2", "isCorrect": false },
+        { "id": 2, "text": "1 2 2", "isCorrect": false },
+        { "id": 3, "text": "0 2 2", "isCorrect": true },
+        { "id": 4, "text": "0 1 2", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Каким будет результат?",
+      "image": "./pictures/cycles/cycles8.png",
+      "options": [
+        { "id": 1, "text": "false true false", "isCorrect": false },
+        { "id": 2, "text": "false false true", "isCorrect": true },
+        { "id": 3, "text": "false true true", "isCorrect": false },
+        { "id": 4, "text": "true true false", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какая опция позволяет установить hasName равным true, если вы не можете передать true в качестве аргумента?",
+      "image": "./pictures/cycles/cycles9.png",
+      "options": [
+        { "id": 1, "text": "!!name", "isCorrect": true },
+        { "id": 2, "text": "name", "isCorrect": false },
+        { "id": 3, "text": "new Boolean(name)", "isCorrect": false },
+        { "id": 4, "text": "name.length", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой цикл не выполняется, если условие ложно с самого начала?",
+      "options": [
+        { "id": 1, "text": "do...while", "isCorrect": false },
+        { "id": 2, "text": "while", "isCorrect": true },
+        { "id": 3, "text": "for", "isCorrect": false },
+        { "id": 4, "text": "forEach", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой оператор пропускает текущую итерацию цикла и переходит к следующей?",
+      "options": [
+        { "id": 1, "text": "break", "isCorrect": false },
+        { "id": 2, "text": "return", "isCorrect": false },
+        { "id": 3, "text": "exit", "isCorrect": false },
+        { "id": 4, "text": "continue", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой результат будет возвращен при применении оператора `&&` к выражению `false && true`?",
+      "options": [
+        { "id": 1, "text": "undefined", "isCorrect": false },
+        { "id": 2, "text": "NaN", "isCorrect": false },
+        { "id": 3, "text": "true", "isCorrect": false },
+        { "id": 4, "text": "false", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой результат будет при применении оператора `||` к выражению `null || 'Hello'`?",
+      "options": [
+        { "id": 1, "text": "null", "isCorrect": false },
+        { "id": 2, "text": "false", "isCorrect": false },
+        { "id": 3, "text": "Hello", "isCorrect": true },
+        { "id": 4, "text": "undefined", "isCorrect": false }
+      ]
+    }
+  ],
+  "DOM и события": [
+    {
+      "id": 1,
+      "text": "Назовите три фазы распространения событий",
+      "options": [
+        { "id": 1, "text": "Цeль > Зaxвaт > Bcплытиe", "isCorrect": false },
+        { "id": 2, "text": "Bcплытиe > Цeль > Зaxвaт", "isCorrect": false },
+        { "id": 3, "text": "Цeль > Bcплытиe > Зaxвaт", "isCorrect": false },
+        { "id": 4, "text": "Зaxвaт > Цeль > Bcплытиe", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Как долго будет доступен `cool_secret`, сохраненный в `sessionStorage`?",
+      "image": "./pictures/dom/dom1.png",
+      "options": [
+        { "id": 1, "text": "Всегда", "isCorrect": false },
+        { "id": 2, "text": "Пoкa нe зaкpoeм вклaдкy", "isCorrect": true },
+        { "id": 3, "text": "Пoкa нe зaкpoeм бpayзep", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Что будет в event.target после клика на кнопку?",
+      "image": "./pictures/dom/dom2.png",
+      "options": [
+        { "id": 1, "text": "Bнeшний div", "isCorrect": false },
+        { "id": 2, "text": "Bнyтpeнний div", "isCorrect": false },
+        { "id": 3, "text": "button", "isCorrect": true },
+        { "id": 4, "text": "Maccив c элeмeнтaми", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Что будет в консоли после клика по параграфу?",
+      "image": "./pictures/dom/dom3.png",
+      "options": [
+        { "id": 1, "text": "p div", "isCorrect": true },
+        { "id": 2, "text": "div p", "isCorrect": false },
+        { "id": 3, "text": "p", "isCorrect": false },
+        { "id": 4, "text": "div", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой метод используется для добавления обработчика события на элемент?",
+      "options": [
+        { "id": 1, "text": "addListener", "isCorrect": false },
+        { "id": 2, "text": "addEventListener", "isCorrect": true },
+        { "id": 3, "text": "onEvent", "isCorrect": false },
+        { "id": 4, "text": "bindEvent", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой метод можно использовать для получения данных из `localStorage`?",
+      "options": [
+        { "id": 1, "text": "getItem()", "isCorrect": true },
+        { "id": 2, "text": "retrieveItem()", "isCorrect": false },
+        { "id": 3, "text": "get()", "isCorrect": false },
+        { "id": 4, "text": "fetch()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой метод используется для удаления элемента из `localStorage`?",
+      "options": [
+        { "id": 1, "text": "deleteItem()", "isCorrect": false },
+        { "id": 2, "text": "clearItem()", "isCorrect": false },
+        { "id": 3, "text": "eraseItem()", "isCorrect": false },
+        { "id": 4, "text": "removeItem()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой метод DOM используется для получения всех дочерних элементов элемента?",
+      "options": [
+        { "id": 1, "text": "childNodes", "isCorrect": false },
+        { "id": 2, "text": "children", "isCorrect": true },
+        { "id": 3, "text": "getChildElements", "isCorrect": false },
+        { "id": 4, "text": "findChildren", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Как можно предотвратить действия по умолчанию при обработке события?",
+      "options": [
+        { "id": 1, "text": "event.stopPropagation()", "isCorrect": false },
+        { "id": 2, "text": "event.preventDefault()", "isCorrect": true },
+        { "id": 3, "text": "event.preventAction()", "isCorrect": false },
+        { "id": 4, "text": "event.stopDefault()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой метод используется для динамического добавления элемента в DOM?",
+      "options": [
+        { "id": 1, "text": "appendChild()", "isCorrect": false },
+        { "id": 2, "text": "insertChild()", "isCorrect": false },
+        { "id": 3, "text": "addElement()", "isCorrect": false },
+        { "id": 4, "text": "createElement()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой объект в JavaScript можно использовать для работы с событиями в браузере?",
+      "options": [
+        { "id": 1, "text": "document", "isCorrect": true },
+        { "id": 2, "text": "window", "isCorrect": false },
+        { "id": 3, "text": "event", "isCorrect": false },
+        { "id": 4, "text": "element", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой метод используется для остановки распространения события?",
+      "options": [
+        { "id": 1, "text": "event.preventDefault()", "isCorrect": false },
+        { "id": 2, "text": "event.cancelBubble()", "isCorrect": false },
+        { "id": 3, "text": "event.stopDefault()", "isCorrect": false },
+        { "id": 4, "text": "event.stopPropagation()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой метод используется для удаления обработчика события?",
+      "options": [
+        { "id": 1, "text": "removeListener()", "isCorrect": false },
+        { "id": 2, "text": "removeEventListener()", "isCorrect": true },
+        { "id": 3, "text": "detachEvent()", "isCorrect": false },
+        { "id": 4, "text": "unbindEvent()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой метод используется для получения элемента по его ID?",
+      "options": [
+        { "id": 1, "text": "document.querySelector()", "isCorrect": false },
+        { "id": 2, "text": "document.getElementById()", "isCorrect": true },
+        { "id": 3, "text": "document.getElementByName()", "isCorrect": false },
+        { "id": 4, "text": "document.getId()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой метод используется для замены одного элемента DOM другим?",
+      "options": [
+        { "id": 1, "text": "swapElement()", "isCorrect": false },
+        { "id": 2, "text": "updateChild()", "isCorrect": false },
+        { "id": 3, "text": "changeNode()", "isCorrect": false },
+        { "id": 4, "text": "replaceChild()", "isCorrect": true }
+      ]
+    }
+
+  ],
+  "Основы CSS": [
+    {
+      "id": 1,
+      "text": "Какое расширение имеет файл стилей?",
+      "options": [
+        { "id": 1, "text": ".scs", "isCorrect": false },
+        { "id": 2, "text": ".style", "isCorrect": false },
+        { "id": 3, "text": ".css", "isCorrect": true },
+        { "id": 4, "text": ".ssc", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какое свойство изменяет прозрачность элемента?",
+      "options": [
+        { "id": 1, "text": "clarity", "isCorrect": false },
+        { "id": 2, "text": "transparency", "isCorrect": false },
+        { "id": 3, "text": "transition", "isCorrect": false },
+        { "id": 4, "text": "opacity()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какое свойство определяет номер слоя в котором будет размещен элемент?",
+      "options": [
+        { "id": 1, "text": "z-index", "isCorrect": true },
+        { "id": 2, "text": "z-number", "isCorrect": false },
+        { "id": 3, "text": "layer-index", "isCorrect": false },
+        { "id": 4, "text": "layer-number", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Можете ли вы иметь несколько box-shadows?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какое правило позволяет повысить приоритет стиля?",
+      "options": [
+        { "id": 1, "text": "!priority", "isCorrect": false },
+        { "id": 2, "text": "!hight", "isCorrect": false },
+        { "id": 3, "text": "!important", "isCorrect": true },
+        { "id": 4, "text": "!", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какое свойство CSS наследуются?",
+      "options": [
+        { "id": 1, "text": "visibility", "isCorrect": true },
+        { "id": 2, "text": "border", "isCorrect": false },
+        { "id": 3, "text": "background-color", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой из указанных CSS-селекторов называется универсальным селектором и выбирает любые элементы?",
+      "options": [
+        { "id": 1, "text": "+", "isCorrect": false },
+        { "id": 2, "text": "~", "isCorrect": false },
+        { "id": 3, "text": "#all", "isCorrect": false },
+        { "id": 4, "text": "*", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Можно ли использовать свойство border-radius без свойства border?",
+      "options": [
+        { "id": 1, "text": "Нет", "isCorrect": false },
+        { "id": 2, "text": "Да", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какое свойство используется для отображения рисунка в виде рамки вокруг элемента?",
+      "options": [
+        { "id": 1, "text": "border-collapse", "isCorrect": false },
+        { "id": 2, "text": "border-background", "isCorrect": false },
+        { "id": 3, "text": "border-image", "isCorrect": true },
+        { "id": 4, "text": "border-style", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какая из CSS-величин является относительной?",
+      "options": [
+        { "id": 1, "text": "cm", "isCorrect": false },
+        { "id": 2, "text": "em", "isCorrect": true },
+        { "id": 3, "text": "in", "isCorrect": false },
+        { "id": 4, "text": "en", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какое свойство используется для обтекания изображения текстом?",
+      "options": [
+        { "id": 1, "text": "wrap", "isCorrect": false },
+        { "id": 2, "text": "flow", "isCorrect": false },
+        { "id": 3, "text": "Cвoйcтвa нe cyщecтвyeт", "isCorrect": false },
+        { "id": 4, "text": "align", "isCorrect": false },
+        { "id": 5, "text": "float", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какое правило позволяет подключать сторонние шрифты?",
+      "options": [
+        { "id": 1, "text": "@font-face", "isCorrect": true },
+        { "id": 2, "text": "@font", "isCorrect": false },
+        { "id": 3, "text": "@font-rule", "isCorrect": false },
+        { "id": 4, "text": "@fonts", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Если HTML-элемент нужно сделать полупрозрачным (фон и содержимое), то для него указывается свойство opacity со значением...",
+      "options": [
+        { "id": 1, "text": "50%", "isCorrect": false },
+        { "id": 2, "text": "0.5", "isCorrect": true },
+        { "id": 3, "text": "transparent", "isCorrect": false },
+        { "id": 4, "text": "0.5%", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой из селекторов выберет все HTML-элементы div с атрибутом title содержащим внутри значения подслово «bar»?",
+      "options": [
+        { "id": 1, "text": "div[title*=\"bar\"]", "isCorrect": true },
+        { "id": 2, "text": "div[title~=\"bar\"]", "isCorrect": false },
+        { "id": 3, "text": "div[title^=\"bar\"]", "isCorrect": false },
+        { "id": 4, "text": "div[title|=\"bar\"]", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какое значение у свойства display у элемента input по умолчанию?",
+      "options": [
+        { "id": 1, "text": "inline-block", "isCorrect": true },
+        { "id": 2, "text": "inline", "isCorrect": false },
+        { "id": 3, "text": "block", "isCorrect": false }
+      ]
+    }
+  ],
+  "HTML": [
+    {
+      "id": 1,
+      "text": "Сколько типов графических объектов разрешено SVG?",
+      "options": [
+        { "id": 1, "text": "2", "isCorrect": false },
+        { "id": 2, "text": "3", "isCorrect": true },
+        { "id": 3, "text": "7", "isCorrect": false },
+        { "id": 4, "text": "5", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Элемент <canvas> является _____ для графики",
+      "options": [
+        { "id": 1, "text": "компонентом", "isCorrect": false },
+        { "id": 2, "text": "методом", "isCorrect": false },
+        { "id": 3, "text": "контейнером", "isCorrect": true },
+        { "id": 4, "text": "атрибутом", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какой элемент обеспечивает функцию автозаполнения в текстовом поле?",
+      "options": [
+        { "id": 1, "text": "<autocompleted>", "isCorrect": false },
+        { "id": 2, "text": "<select>", "isCorrect": false },
+        { "id": 3, "text": "<datalist>", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Как сохранить в HTML пробелы и разрывы строк?",
+      "options": [
+        { "id": 1, "text": "Using <p> tag", "isCorrect": false },
+        { "id": 2, "text": "Using <pre> tag", "isCorrect": true },
+        { "id": 3, "text": "Heт вepнoгo oтвeтa", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой элемент представляет собой раздел документа связанный с другим документом?",
+      "options": [
+        { "id": 1, "text": "navigation", "isCorrect": false },
+        { "id": 2, "text": "option", "isCorrect": false },
+        { "id": 3, "text": "anchor tag", "isCorrect": true },
+        { "id": 4, "text": "nav", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой из этого не является медиа-тегом в HTML?",
+      "options": [
+        { "id": 1, "text": "<track>", "isCorrect": false },
+        { "id": 2, "text": "<image>", "isCorrect": true },
+        { "id": 3, "text": "<audio>", "isCorrect": false },
+        { "id": 4, "text": "<source>", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой тег создает список вариантов, которые можно выбирать при наборе в текстовом поле?",
+      "options": [
+        { "id": 1, "text": "<searchlist>", "isCorrect": false },
+        { "id": 2, "text": "<datalist>", "isCorrect": true },
+        { "id": 3, "text": "<optionlist>", "isCorrect": false },
+        { "id": 4, "text": "<select>", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой из следующих селекторов выбирает прямых потомков?",
+      "options": [
+        { "id": 1, "text": "div.p", "isCorrect": false },
+        { "id": 2, "text": "div p", "isCorrect": false },
+        { "id": 3, "text": "div > p", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой тег нужно добавить для переноса строки?",
+      "options": [
+        { "id": 1, "text": "tr", "isCorrect": false },
+        { "id": 2, "text": "hr", "isCorrect": false },
+        { "id": 3, "text": "pr", "isCorrect": false },
+        { "id": 4, "text": "br", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой тег создаёт нумерованный список?",
+      "options": [
+        { "id": 1, "text": "ol", "isCorrect": true },
+        { "id": 2, "text": "dl", "isCorrect": false },
+        { "id": 3, "text": "ul", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Можно ли с точки зрения семантики размещать несколько header-ов на странице?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "С помощью какого атрибута можно указать, что возможен выбор нескольких опций в элементе select?",
+      "options": [
+        { "id": 1, "text": "several", "isCorrect": false },
+        { "id": 2, "text": "many", "isCorrect": false },
+        { "id": 3, "text": "multiple", "isCorrect": true },
+        { "id": 4, "text": "multi", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой атрибут позволяет начать загружать видео из тега video сразу при открытии страницы?",
+      "options": [
+        { "id": 1, "text": "src", "isCorrect": false },
+        { "id": 2, "text": "autoload", "isCorrect": false },
+        { "id": 3, "text": "loop", "isCorrect": false },
+        { "id": 4, "text": "load", "isCorrect": false },
+        { "id": 5, "text": "preload", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой атрибут позволяет указать регулярное выражение, которому должно соответствовать значение элемента input?",
+      "options": [
+        { "id": 1, "text": "regexp", "isCorrect": false },
+        { "id": 2, "text": "validation", "isCorrect": false },
+        { "id": 3, "text": "filter", "isCorrect": false },
+        { "id": 4, "text": "pattern", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Может ли один input быть связан с несколькими label?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    }
+  ],
+  "Блочная модель и отступы": [
+    {
+      "id": 1,
+      "text": "Разрешено ли использовать отрицательные значения для свойства margin?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какое из следующих свойств управляет горизонтальным переполнением встроенного (inline) блока",
+      "options": [
+        { "id": 1, "text": "overflow", "isCorrect": false },
+        { "id": 2, "text": "overflow-x", "isCorrect": true },
+        { "id": 3, "text": "overflow-y", "isCorrect": false },
+        { "id": 4, "text": "overflow-k", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какое значение по умолчанию для свойств box-sizing?",
+      "options": [
+        { "id": 1, "text": "content-box", "isCorrect": true },
+        { "id": 2, "text": "border-box", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Отступы (padding) могут иметь отрицательное значение?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Если Вам нужно задать внутренний отступ у элемента, какое свойство Вы будете использовать?",
+      "options": [
+        { "id": 1, "text": "border", "isCorrect": false },
+        { "id": 2, "text": "margin", "isCorrect": false },
+        { "id": 3, "text": "padding", "isCorrect": true },
+        { "id": 4, "text": "indent", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Что из следующего определяет 1% ширины области просмотра",
+      "options": [
+        { "id": 1, "text": "vh -1%", "isCorrect": false },
+        { "id": 2, "text": "vw -1%", "isCorrect": true },
+        { "id": 3, "text": "99px", "isCorrect": false },
+        { "id": 4, "text": "vmin", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Каково значение 1vmax если область просмотра имеет ширину 1000px и высоту 800px?",
+      "options": [
+        { "id": 1, "text": "8px", "isCorrect": false },
+        { "id": 2, "text": "100px", "isCorrect": false },
+        { "id": 3, "text": "10px", "isCorrect": true },
+        { "id": 4, "text": "80px", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой должна быть ширина таблицы, чтобы ширина таблицы соответствовала текущей ширине окна браузера?",
+      "options": [
+        { "id": 1, "text": "1080px", "isCorrect": false },
+        { "id": 2, "text": "1920px", "isCorrect": false },
+        { "id": 3, "text": "full-screen", "isCorrect": false },
+        { "id": 4, "text": "100%", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Что произойдет при margin: auto?",
+      "options": [
+        { "id": 1, "text": "Cдвинeтcя впpaвo", "isCorrect": false },
+        { "id": 2, "text": "Бyдeт oтцeнтpиpoвaн", "isCorrect": true },
+        { "id": 3, "text": "Пoтepяeт oтcтyпы", "isCorrect": false },
+        { "id": 4, "text": "Cтaнeт нeвидимым", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Каким образом с помощью CSS можно центрировать inline контент блочного элемента (например, <div>) по горизонтали?",
+      "options": [
+        { "id": 1, "text": "vertical-align: center;", "isCorrect": false },
+        { "id": 2, "text": "justify-content: center;", "isCorrect": false },
+        { "id": 3, "text": "text-align: center;", "isCorrect": true },
+        { "id": 4, "text": "align-items: center;", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Размер окна браузера 1000 пикселей. На страницу добавили блок с шириной 40%. Затем в этот блок добавили таблицу с шириной 50%. Какова будет ширина таблица в пикселях?",
+      "options": [
+        { "id": 1, "text": "200px", "isCorrect": true },
+        { "id": 2, "text": "250px", "isCorrect": false },
+        { "id": 3, "text": "350px", "isCorrect": false },
+        { "id": 4, "text": "500px", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какое свойство CSS устанавливает величину отступа первой строки блока текста?",
+      "options": [
+        { "id": 1, "text": "text-indent", "isCorrect": true },
+        { "id": 2, "text": "text-margin", "isCorrect": false },
+        { "id": 3, "text": "text-padding", "isCorrect": false },
+        { "id": 4, "text": "text-out", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое значение свойства object-fit по умолчанию?",
+      "options": [
+        { "id": 1, "text": "auto", "isCorrect": false },
+        { "id": 2, "text": "cover", "isCorrect": false },
+        { "id": 3, "text": "100%", "isCorrect": false },
+        { "id": 4, "text": "contain", "isCorrect": false },
+        { "id": 5, "text": "fill", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какое свойство позволяет ограничить область элемента, в которой будет отображено его содержимое?",
+      "options": [
+        { "id": 1, "text": "cut", "isCorrect": false },
+        { "id": 2, "text": "crop", "isCorrect": false },
+        { "id": 3, "text": "clip", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Свойство, которое устанавливает, как отображать границы вокруг ячеек таблицы, называется:",
+      "options": [
+        { "id": 1, "text": "border-inherit", "isCorrect": false },
+        { "id": 2, "text": "border-collapse", "isCorrect": true },
+        { "id": 3, "text": "border-style", "isCorrect": false },
+        { "id": 4, "text": "border", "isCorrect": false }
+      ]
+    }
+  ],
+  "Flexbox": [
+    {
+      "id": 1,
+      "text": "Является ли flex-контейнер блочным контейнером?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Если вам потребуется выставить элементы в столбик. Какое свойство может помочь?",
+      "options": [
+        { "id": 1, "text": "align-items: flex-start", "isCorrect": false },
+        { "id": 2, "text": "flex: 0", "isCorrect": false },
+        { "id": 3, "text": "flex-direction: column", "isCorrect": true },
+        { "id": 4, "text": "justify-content: flex", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Верно ли утверждение: свойство align-content указывает выравнивание по умолчанию для элементов внутри гибкого контейнера.",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какое свойство может устанавливать свойство align-self и justify-self в одном объявлении?",
+      "options": [
+        { "id": 1, "text": "place-items", "isCorrect": false },
+        { "id": 2, "text": "self-place", "isCorrect": false },
+        { "id": 3, "text": "position-self", "isCorrect": false },
+        { "id": 4, "text": "place-self", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какое значение свойства justify-content выровняет элементы по центру вдоль основной оси?",
+      "options": [
+        { "id": 1, "text": "space-between", "isCorrect": false },
+        { "id": 2, "text": "center", "isCorrect": true },
+        { "id": 3, "text": "flex-end", "isCorrect": false },
+        { "id": 4, "text": "stretch", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какое свойство управляет выравниванием flex-элементов по поперечной оси?",
+      "options": [
+        { "id": 1, "text": "align-items", "isCorrect": true },
+        { "id": 2, "text": "justify-content", "isCorrect": false },
+        { "id": 3, "text": "flex-direction", "isCorrect": false },
+        { "id": 4, "text": "order", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой параметр значения flex-direction располагает элементы справа налево?",
+      "options": [
+        { "id": 1, "text": "column-reverse", "isCorrect": false },
+        { "id": 2, "text": "row", "isCorrect": false },
+        { "id": 3, "text": "row-reverse", "isCorrect": true },
+        { "id": 4, "text": "column", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какое свойство определяет порядок отображения flex-элемента относительно других элементов?",
+      "options": [
+        { "id": 1, "text": "flex-grow", "isCorrect": false },
+        { "id": 2, "text": "order", "isCorrect": true },
+        { "id": 3, "text": "flex-basis", "isCorrect": false },
+        { "id": 4, "text": "align-self", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какое значение свойства align-items растянет flex-элементы на всю высоту flex-контейнера?",
+      "options": [
+        { "id": 1, "text": "flex-start", "isCorrect": false },
+        { "id": 2, "text": "center", "isCorrect": false },
+        { "id": 3, "text": "stretch", "isCorrect": true },
+        { "id": 4, "text": "baseline", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какое свойство управляет доступным пространством внутри flex-элемента?",
+      "options": [
+        { "id": 1, "text": "flex-grow", "isCorrect": true },
+        { "id": 2, "text": "flex-basis", "isCorrect": false },
+        { "id": 3, "text": "order", "isCorrect": false },
+        { "id": 4, "text": "flex-shrink", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Вы используете flexbox, и требуется изменить порядок следования элементов, каким свойством нужно воспользоваться?",
+      "options": [
+        { "id": 1, "text": "order", "isCorrect": true },
+        { "id": 2, "text": "flex-wrap", "isCorrect": false },
+        { "id": 3, "text": "sorter", "isCorrect": false },
+        { "id": 4, "text": "column", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какое значение свойства flex-wrap позволяет flex-элементам переноситься на новую строку?",
+      "options": [
+        { "id": 1, "text": "nowrap", "isCorrect": false },
+        { "id": 2, "text": "wrap", "isCorrect": true },
+        { "id": 3, "text": "wrap-reverse", "isCorrect": false },
+        { "id": 4, "text": "flex-start", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое свойство Flexbox используется для управления пространством между строками в многострочном flex-контейнере?",
+      "options": [
+        { "id": 1, "text": "justify-content", "isCorrect": false },
+        { "id": 2, "text": "align-items", "isCorrect": false },
+        { "id": 3, "text": "align-content", "isCorrect": true },
+        { "id": 4, "text": "flex-wrap", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какие свойства нужно комбинировать, чтобы распределить строки flex-контейнера с переносами?",
+      "options": [
+        { "id": 1, "text": "flex-wrap и align-content", "isCorrect": true },
+        { "id": 2, "text": "flex-direction и justify-content", "isCorrect": false },
+        { "id": 3, "text": "align-items и flex-grow", "isCorrect": false },
+        { "id": 4, "text": "order и align-self", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какое свойство используется для управления расстоянием между flex-элементами?",
+      "options": [
+        { "id": 1, "text": "gap", "isCorrect": true },
+        { "id": 2, "text": "margin", "isCorrect": false },
+        { "id": 3, "text": "padding", "isCorrect": false },
+        { "id": 4, "text": "space-around", "isCorrect": false }
+      ]
+    }
+  ],
+  "Псевдоэлементы": [
+    {
+      "id": 1,
+      "text": "Какое свойство используется с псевдоэлементами ::before и ::after для вставки сгенерированного содержимого?",
+      "options": [
+        { "id": 1, "text": "text", "isCorrect": false },
+        { "id": 2, "text": "html", "isCorrect": false },
+        { "id": 3, "text": "content", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой псевдоэлемент используется для добавления содержимого в начале элемента?",
+      "options": [
+        { "id": 1, "text": "::before", "isCorrect": true },
+        { "id": 2, "text": "::start", "isCorrect": false },
+        { "id": 3, "text": "::insert", "isCorrect": false },
+        { "id": 4, "text": "::prepend", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какой псевдоэлемент добавляет содержимое в конец элемента?",
+      "options": [
+        { "id": 1, "text": "::end", "isCorrect": false },
+        { "id": 2, "text": "::append", "isCorrect": false },
+        { "id": 3, "text": "::last", "isCorrect": false },
+        { "id": 4, "text": "::after", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой псевдоэлемент используется для стилизации первой строки блока текста?",
+      "options": [
+        { "id": 1, "text": "::first-line", "isCorrect": true },
+        { "id": 2, "text": "::first", "isCorrect": false },
+        { "id": 3, "text": "::line", "isCorrect": false },
+        { "id": 4, "text": "::start-line", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какое свойство можно использовать для управления выравниванием текста псевдоэлемента?",
+      "options": [
+        { "id": 1, "text": "text-align", "isCorrect": true },
+        { "id": 2, "text": "align-content", "isCorrect": false },
+        { "id": 3, "text": "justify-content", "isCorrect": false },
+        { "id": 4, "text": "position", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой псевдоэлемент можно использовать для выделения всех слов с первого по последнее в предложении?",
+      "options": [
+        { "id": 1, "text": "::first-line", "isCorrect": false },
+        { "id": 2, "text": "::selection", "isCorrect": true },
+        { "id": 3, "text": "::last-line", "isCorrect": false },
+        { "id": 4, "text": "::all-text", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой псевдоэлемент позволяет стилизовать контейнер ячейки таблицы, если текст выходит за её пределы?",
+      "options": [
+        { "id": 1, "text": "::line-clamp", "isCorrect": false },
+        { "id": 2, "text": "::text-overflow", "isCorrect": false },
+        { "id": 3, "text": "::marker", "isCorrect": false },
+        { "id": 4, "text": "::spanning", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой псевдоэлемент можно использовать для стилизации места подстановки текста внутри элемента input?",
+      "options": [
+        { "id": 1, "text": "::hint", "isCorrect": false },
+        { "id": 2, "text": "::placeholder", "isCorrect": true },
+        { "id": 3, "text": "::helper-text", "isCorrect": false },
+        { "id": 4, "text": "::input-text", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой псевдоэлемент используется для стилизации маркеров списка?",
+      "options": [
+        { "id": 1, "text": "::bullet", "isCorrect": false },
+        { "id": 2, "text": "::list-marker", "isCorrect": false },
+        { "id": 3, "text": "::marker", "isCorrect": true },
+        { "id": 4, "text": "::list-item", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой псевдоэлемент используется для стилизации первой буквы блока текста?",
+      "options": [
+        { "id": 1, "text": "::first-letter", "isCorrect": true },
+        { "id": 2, "text": "::initial", "isCorrect": false },
+        { "id": 3, "text": "::letter", "isCorrect": false },
+        { "id": 4, "text": "::capitalize", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой псевдокласс сработает при установке курсора в текстовое поле?",
+      "options": [
+        { "id": 1, "text": ":active", "isCorrect": false },
+        { "id": 2, "text": ":after", "isCorrect": false },
+        { "id": 3, "text": ":focus", "isCorrect": true },
+        { "id": 4, "text": ":hover", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой из селекторов покрасит второй элемент li?",
+      "options": [
+        { "id": 1, "text": "li:nth-child(2n+1)", "isCorrect": false },
+        { "id": 2, "text": "li:nth-child(n)", "isCorrect": false },
+        { "id": 3, "text": "li:nth-child(2n)", "isCorrect": false },
+        { "id": 4, "text": "li:nth-child(2)", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое свойство является обязательным для работы ::after?",
+      "options": [
+        { "id": 1, "text": "height", "isCorrect": false },
+        { "id": 2, "text": "position", "isCorrect": false },
+        { "id": 3, "text": "font-family", "isCorrect": false },
+        { "id": 4, "text": "content", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Вы обнаружили, что цвет ссылок меняется, когда они являются посещёнными. Какой CSS-код необходимо задать, чтобы цвет посещённых и не посещённых ссылок был одним и тем же?",
+      "options": [
+        { "id": 1, "text": "a:link, a:visited{color: black}", "isCorrect": true },
+        { "id": 2, "text": "a:link{color: black}", "isCorrect": false },
+        { "id": 3, "text": "a:active, a:visited{color: black}", "isCorrect": false },
+        { "id": 4, "text": "a:link, a:active {color: black}", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Псевдоэлемент ::selection, какие свойства применимы к нему?",
+      "options": [
+        { "id": 1, "text": "Bce cвoйcтвa CSS", "isCorrect": false },
+        { "id": 2, "text": "Toлькo font-size и font-style", "isCorrect": false },
+        { "id": 3, "text": "background-color и color", "isCorrect": true },
+        { "id": 4, "text": "Hикaкиe cвoйcтвa", "isCorrect": false }
+      ]
+    }
+  ],
+  "Grid": [
+    {
+      "id": 1,
+      "text": "Какое свойство используется для создания сетки в CSS Grid?",
+      "options": [
+        { "id": 1, "text": "display: flex", "isCorrect": false },
+        { "id": 2, "text": "display: grid", "isCorrect": true },
+        { "id": 3, "text": "grid: auto", "isCorrect": false },
+        { "id": 4, "text": "display: inline-grid", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какое свойство задает количество колонок в grid-контейнере?",
+      "options": [
+        { "id": 1, "text": "grid-columns", "isCorrect": false },
+        { "id": 2, "text": "column-count", "isCorrect": false },
+        { "id": 3, "text": "grid-template-columns", "isCorrect": true },
+        { "id": 4, "text": "grid-area-columns", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какое свойство позволяет задать промежуток между строками и колонками?",
+      "options": [
+        { "id": 1, "text": "grid-gap", "isCorrect": true },
+        { "id": 2, "text": "gap-between", "isCorrect": false },
+        { "id": 3, "text": "spacing", "isCorrect": false },
+        { "id": 4, "text": "grid-spacing", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какое значение grid-template-columns задает автоматическую ширину колонок?",
+      "options": [
+        { "id": 1, "text": "auto", "isCorrect": false },
+        { "id": 2, "text": "100%", "isCorrect": false },
+        { "id": 3, "text": "1fr", "isCorrect": true },
+        { "id": 4, "text": "flex", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какая функция используется для создания повторяющихся колонок в CSS Grid?",
+      "options": [
+        { "id": 1, "text": "auto-fit()", "isCorrect": false },
+        { "id": 2, "text": "repeat()", "isCorrect": true },
+        { "id": 3, "text": "columns()", "isCorrect": false },
+        { "id": 4, "text": "repeat-grid()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой CSS Grid-свойство управляет расположением элементов по осям?",
+      "options": [
+        { "id": 1, "text": "grid-row и grid-column", "isCorrect": false },
+        { "id": 2, "text": "display: flex", "isCorrect": false },
+        { "id": 3, "text": "grid-start и grid-end", "isCorrect": false },
+        { "id": 4, "text": "align-items и justify-items", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой псевдокласс используется для автоматической подгонки размера колонок под ширину контейнера?",
+      "options": [
+        { "id": 1, "text": "auto-fit", "isCorrect": true },
+        { "id": 2, "text": "grid-fit", "isCorrect": false },
+        { "id": 3, "text": "flex-fit", "isCorrect": false },
+        { "id": 4, "text": "fit-columns", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какое свойство позволяет элементу grid растянуться на несколько колонок?",
+      "options": [
+        { "id": 1, "text": "grid-column-span", "isCorrect": false },
+        { "id": 2, "text": "grid-column-end", "isCorrect": false },
+        { "id": 3, "text": "grid-span", "isCorrect": false },
+        { "id": 4, "text": "grid-column", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какое значение свойства align-items выравнивает содержимое по центру?",
+      "options": [
+        { "id": 1, "text": "align-items: flex-start", "isCorrect": false },
+        { "id": 2, "text": "align-items: center", "isCorrect": true },
+        { "id": 3, "text": "align-items: stretch", "isCorrect": false },
+        { "id": 4, "text": "align-items: flex-end", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой тип единицы измерения flexibly scales элементы внутри grid?",
+      "options": [
+        { "id": 1, "text": "px", "isCorrect": false },
+        { "id": 2, "text": "em", "isCorrect": false },
+        { "id": 3, "text": "fr", "isCorrect": true },
+        { "id": 4, "text": "%", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Может ли грид-элемент быть грид-контейнером?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какое свойство используется для задания имен областей в CSS Grid?",
+      "options": [
+        { "id": 1, "text": "grid-template-names", "isCorrect": false },
+        { "id": 2, "text": "grid-template-areas", "isCorrect": true },
+        { "id": 3, "text": "grid-area-names", "isCorrect": false },
+        { "id": 4, "text": "template-names", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое значение свойства grid-auto-flow размещает элементы построчно?",
+      "options": [
+        { "id": 1, "text": "row", "isCorrect": true },
+        { "id": 2, "text": "column", "isCorrect": false },
+        { "id": 3, "text": "dense", "isCorrect": false },
+        { "id": 4, "text": "auto", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой псевдокласс может быть полезен для адаптации размеров колонок?",
+      "options": [
+        { "id": 1, "text": "@media", "isCorrect": false },
+        { "id": 2, "text": "@supports", "isCorrect": false },
+        { "id": 3, "text": "hover", "isCorrect": false },
+        { "id": 4, "text": "auto-fill", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Как можно создать фиксированное количество колонок в сетке с помощью grid-template-columns?",
+      "options": [
+        { "id": 1, "text": "repeat(3, 1fr)", "isCorrect": true },
+        { "id": 2, "text": "grid-columns: 3", "isCorrect": false },
+        { "id": 3, "text": "grid-auto-columns: 1fr", "isCorrect": false },
+        { "id": 4, "text": "grid-template-rows: 3", "isCorrect": false }
+      ]
+    }
+  ],
+  "Анимации и переходы": [
+    {
+      "id": 1,
+      "text": "Какое свойство используется для задания длительности перехода в CSS?",
+      "options": [
+        { "id": 1, "text": "animation-duration", "isCorrect": false },
+        { "id": 2, "text": "transition-duration", "isCorrect": true },
+        { "id": 3, "text": "transition-delay", "isCorrect": false },
+        { "id": 4, "text": "animation-delay", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какое значение свойства animation-timing-function создает эффект замедления в начале и конце анимации?",
+      "options": [
+        { "id": 1, "text": "ease-in-out", "isCorrect": true },
+        { "id": 2, "text": "linear", "isCorrect": false },
+        { "id": 3, "text": "ease", "isCorrect": false },
+        { "id": 4, "text": "ease-out", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какое свойство используется для определения задержки перед началом перехода?",
+      "options": [
+        { "id": 1, "text": "transition-delay", "isCorrect": true },
+        { "id": 2, "text": "animation-delay", "isCorrect": false },
+        { "id": 3, "text": "transition-duration", "isCorrect": false },
+        { "id": 4, "text": "animation-timing-function", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какое свойство используется для задания количества повторов анимации?",
+      "options": [
+        { "id": 1, "text": "animation-timing-function", "isCorrect": false },
+        { "id": 2, "text": "animation-duration", "isCorrect": false },
+        { "id": 3, "text": "animation-iteration-count", "isCorrect": true },
+        { "id": 4, "text": "transition-repeat", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какое свойство задает список CSS-свойств, к которым применяется переход?",
+      "options": [
+        { "id": 1, "text": "animation-properties", "isCorrect": false },
+        { "id": 2, "text": "transition-properties", "isCorrect": false },
+        { "id": 3, "text": "transition", "isCorrect": false },
+        { "id": 4, "text": "transition-property", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какое свойство позволяет задать начальные и конечные ключевые кадры для анимации?",
+      "options": [
+        { "id": 1, "text": "@keyframes", "isCorrect": true },
+        { "id": 2, "text": "@frames", "isCorrect": false },
+        { "id": 3, "text": "@animate", "isCorrect": false },
+        { "id": 4, "text": "@transition", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой из следующих параметров делает анимацию бесконечной?",
+      "options": [
+        { "id": 1, "text": "animation-repeat: infinite", "isCorrect": false },
+        { "id": 2, "text": "animation-iteration-count: 0", "isCorrect": false },
+        { "id": 3, "text": "animation-iteration-count: infinite", "isCorrect": true },
+        { "id": 4, "text": "animation-timing-function: infinite", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какое свойство определяет направление, в котором воспроизводится анимация?",
+      "options": [
+        { "id": 1, "text": "animation-direction", "isCorrect": true },
+        { "id": 2, "text": "animation-play-state", "isCorrect": false },
+        { "id": 3, "text": "transition-direction", "isCorrect": false },
+        { "id": 4, "text": "animation-repeat-direction", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какое значение свойства animation-fill-mode оставляет конечное состояние анимации после ее завершения?",
+      "options": [
+        { "id": 1, "text": "none", "isCorrect": false },
+        { "id": 2, "text": "backwards", "isCorrect": false },
+        { "id": 3, "text": "forwards", "isCorrect": true },
+        { "id": 4, "text": "both", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какое свойство управляет тем, когда анимация активируется или останавливается?",
+      "options": [
+        { "id": 1, "text": "animation-duration", "isCorrect": false },
+        { "id": 2, "text": "animation-play-state", "isCorrect": true },
+        { "id": 3, "text": "animation-timing-function", "isCorrect": false },
+        { "id": 4, "text": "animation-direction", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Как указать, чтобы анимация двигалась с начала до конца и обратно?",
+      "options": [
+        { "id": 1, "text": "animation-direction: alternate;", "isCorrect": true },
+        { "id": 2, "text": "animation-direction: alternate-reverse", "isCorrect": false },
+        { "id": 3, "text": "animation-direction: normal;", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какое свойство задаёт продолжительность перехода?",
+      "options": [
+        { "id": 1, "text": "transition-property", "isCorrect": false },
+        { "id": 2, "text": "transition-delay", "isCorrect": false },
+        { "id": 3, "text": "transition-timing-function", "isCorrect": false },
+        { "id": 4, "text": "transition-duration", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Изменение какого свойства возможно сделать плавным с помощью transition?",
+      "options": [
+        { "id": 1, "text": "position", "isCorrect": false },
+        { "id": 2, "text": "display", "isCorrect": false },
+        { "id": 3, "text": "visibility", "isCorrect": false },
+        { "id": 4, "text": "opacity", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какое свойство позволяет изменить скорость анимации?",
+      "options": [
+        { "id": 1, "text": "animation-duration", "isCorrect": false },
+        { "id": 2, "text": "transition-duration", "isCorrect": false },
+        { "id": 3, "text": "animation-timing-function", "isCorrect": true },
+        { "id": 4, "text": "transition-timing-function", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какое свойство можно использовать для изменения масштаба элемента в анимации?",
+      "options": [
+        { "id": 1, "text": "animation-scale", "isCorrect": false },
+        { "id": 2, "text": "transform", "isCorrect": true },
+        { "id": 3, "text": "scale", "isCorrect": false },
+        { "id": 4, "text": "animation-transform", "isCorrect": false }
+      ]
+    }
+  ],
+  "Позиционирование": [
+    {
+      "id": 1,
+      "text": "Если значение position задано как static, сработает ли z-index?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какое значение свойства position задает фиксированное позиционирование элемента относительно окна браузера?",
+      "options": [
+        { "id": 1, "text": "relative", "isCorrect": false },
+        { "id": 2, "text": "absolute", "isCorrect": false },
+        { "id": 3, "text": "fixed", "isCorrect": true },
+        { "id": 4, "text": "sticky", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какое значение position позволяет элементу оставаться относительно ближайшего скролла, но не выходить за рамки родителя?",
+      "options": [
+        { "id": 1, "text": "static", "isCorrect": false },
+        { "id": 2, "text": "relative", "isCorrect": false },
+        { "id": 3, "text": "fixed", "isCorrect": false },
+        { "id": 4, "text": "sticky", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой из вариантов position удаляет элемент из потока документа?",
+      "options": [
+        { "id": 1, "text": "static", "isCorrect": false },
+        { "id": 2, "text": "relative", "isCorrect": false },
+        { "id": 3, "text": "absolute", "isCorrect": true },
+        { "id": 4, "text": "inherit", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какое свойство задает начальную точку закрепления для sticky элементов?",
+      "options": [
+        { "id": 1, "text": "z-index", "isCorrect": false },
+        { "id": 2, "text": "overflow", "isCorrect": false },
+        { "id": 3, "text": "padding", "isCorrect": false },
+        { "id": 4, "text": "top, left, right, bottom", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Может ли элемент с position: fixed быть частично скрыт из-за overflow: hidden у родителя?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какая позиция используется для создания всплывающих окон (модалок)?",
+      "options": [
+        { "id": 1, "text": "relative", "isCorrect": false },
+        { "id": 2, "text": "absolute", "isCorrect": false },
+        { "id": 3, "text": "fixed", "isCorrect": true },
+        { "id": 4, "text": "sticky", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какие значения position можно комбинировать с z-index?",
+      "options": [
+        { "id": 1, "text": "Тoлькo relative и absolute", "isCorrect": false },
+        { "id": 2, "text": "Toлькo absolute и fixed", "isCorrect": false },
+        { "id": 3, "text": "Bce, кpoмe static", "isCorrect": true },
+        { "id": 4, "text": "Bce знaчeния", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какое значение position делает элемент относительно ближайшего предка с position, отличным от static?",
+      "options": [
+        { "id": 1, "text": "absolute", "isCorrect": true },
+        { "id": 2, "text": "fixed", "isCorrect": false },
+        { "id": 3, "text": "relative", "isCorrect": false },
+        { "id": 4, "text": "sticky", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какое значение position используют для позиционирования элементов поверх других, например, для подсказок (tooltips)?",
+      "options": [
+        { "id": 1, "text": "relative", "isCorrect": false },
+        { "id": 2, "text": "absolute", "isCorrect": true },
+        { "id": 3, "text": "fixed", "isCorrect": false },
+        { "id": 4, "text": "sticky", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Может ли элемент с position: relative выйти за пределы видимой области родителя?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какое значение position позволяет элементу плавно переходить между статическим и фиксированным позиционированием?",
+      "options": [
+        { "id": 1, "text": "relative", "isCorrect": false },
+        { "id": 2, "text": "absolute", "isCorrect": false },
+        { "id": 3, "text": "sticky", "isCorrect": true },
+        { "id": 4, "text": "fixed", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое значение position нужно использовать, чтобы элемент следовал за пользователем при прокрутке страницы?",
+      "options": [
+        { "id": 1, "text": "fixed", "isCorrect": true },
+        { "id": 2, "text": "relative", "isCorrect": false },
+        { "id": 3, "text": "absolute", "isCorrect": false },
+        { "id": 4, "text": "sticky", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какие значения position могут изменять расположение элемента через свойства top, right, bottom, left?",
+      "options": [
+        { "id": 1, "text": "absolute и fixed", "isCorrect": false },
+        { "id": 2, "text": "relative, absolute и fixed", "isCorrect": true },
+        { "id": 3, "text": "Bce знaчeния", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какое значение position нужно задать элементу, чтобы он позиционировался относительно ближайшего предка с overflow: hidden?",
+      "options": [
+        { "id": 1, "text": "absolute", "isCorrect": true },
+        { "id": 2, "text": "relative", "isCorrect": false },
+        { "id": 3, "text": "fixed", "isCorrect": false },
+        { "id": 4, "text": "sticky", "isCorrect": false }
+      ]
+    }
+  ],
+  "Работа с цветами и фонами": [
+    {
+      "id": 1,
+      "text": "Какой формат используется для задания цвета с прозрачностью в CSS?",
+      "options": [
+        { "id": 1, "text": "HEX", "isCorrect": false },
+        { "id": 2, "text": "RGBA", "isCorrect": true },
+        { "id": 3, "text": "HSL", "isCorrect": false },
+        { "id": 4, "text": "RGB", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой синтаксис используется для задания градиента в CSS?",
+      "options": [
+        { "id": 1, "text": "background: gradient()", "isCorrect": false },
+        { "id": 2, "text": "background: linear-gradient()", "isCorrect": true },
+        { "id": 3, "text": "background: color-gradient()", "isCorrect": false },
+        { "id": 4, "text": "background: gradient-color()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какое свойство CSS задает изображение как фон элемента?",
+      "options": [
+        { "id": 1, "text": "background-image", "isCorrect": true },
+        { "id": 2, "text": "background-color", "isCorrect": false },
+        { "id": 3, "text": "background-pattern", "isCorrect": false },
+        { "id": 4, "text": "background-repeat", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой цвет задается значением #FF0000?",
+      "options": [
+        { "id": 1, "text": "Синий", "isCorrect": false },
+        { "id": 2, "text": "Зеленый", "isCorrect": false },
+        { "id": 3, "text": "Белый", "isCorrect": false },
+        { "id": 4, "text": "Красный", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какое свойство позволяет задать цвет фона элемента?",
+      "options": [
+        { "id": 1, "text": "color", "isCorrect": false },
+        { "id": 2, "text": "border-color", "isCorrect": false },
+        { "id": 3, "text": "background-color", "isCorrect": true },
+        { "id": 4, "text": "font-color", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой из следующих форматов не поддерживает прозрачность?",
+      "options": [
+        { "id": 1, "text": "RGB", "isCorrect": true },
+        { "id": 2, "text": "RGBA", "isCorrect": false },
+        { "id": 3, "text": "HSLA", "isCorrect": false },
+        { "id": 4, "text": "HEX с альфа-каналом", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какое свойство задает положение фонового изображения?",
+      "options": [
+        { "id": 1, "text": "background-color", "isCorrect": false },
+        { "id": 2, "text": "background-repeat", "isCorrect": false },
+        { "id": 3, "text": "background-size", "isCorrect": false },
+        { "id": 4, "text": "background-position", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какое значение background-size заставляет фоновое изображение полностью покрыть элемент?",
+      "options": [
+        { "id": 1, "text": "auto", "isCorrect": false },
+        { "id": 2, "text": "contain", "isCorrect": false },
+        { "id": 3, "text": "cover", "isCorrect": true },
+        { "id": 4, "text": "fill", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "CSS-свойство background-image может содержать несколько изображений?",
+      "options": [
+        { "id": 1, "text": "Нет", "isCorrect": false },
+        { "id": 2, "text": "Да", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какое свойство влияет на размер фонового изображения?",
+      "options": [
+        { "id": 1, "text": "background-origin", "isCorrect": false },
+        { "id": 2, "text": "background-repeat", "isCorrect": false },
+        { "id": 3, "text": "background-width", "isCorrect": false },
+        { "id": 4, "text": "background-size", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой вариант задания цвета НЕ сработает?",
+      "options": [
+        { "id": 1, "text": "color: #hhh;", "isCorrect": true },
+        { "id": 2, "text": "color: #aaa;", "isCorrect": false },
+        { "id": 3, "text": "color: #aaaaaa;", "isCorrect": false },
+        { "id": 4, "text": "color: #000;", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Как размыть изображение?",
+      "options": [
+        { "id": 1, "text": "transform: blur(4px);", "isCorrect": false },
+        { "id": 2, "text": "filter: blur(4px);", "isCorrect": true },
+        { "id": 3, "text": "blur: 4px;", "isCorrect": false },
+        { "id": 4, "text": "transform: blur();", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое свойство определяет режим смешивания цветов выбранного элемента с низлежащими слоями?",
+      "options": [
+        { "id": 1, "text": "blend", "isCorrect": false },
+        { "id": 2, "text": "mix-blending", "isCorrect": false },
+        { "id": 3, "text": "blend-mode", "isCorrect": false },
+        { "id": 4, "text": "mix-blend-mode", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой формат записи цвета в CSS поддерживает только 6 символов?",
+      "options": [
+        { "id": 1, "text": "HEX", "isCorrect": true },
+        { "id": 2, "text": "RGB", "isCorrect": false },
+        { "id": 3, "text": "RGBA", "isCorrect": false },
+        { "id": 4, "text": "HSL", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой из этих вариантов позволяет задать прозрачный цвет в CSS?",
+      "options": [
+        { "id": 1, "text": "rgba(255, 0, 0, 1)", "isCorrect": false },
+        { "id": 2, "text": "rgba(255, 0, 0, 0.5)", "isCorrect": true },
+        { "id": 3, "text": "hex(255, 0, 0, 1)", "isCorrect": false },
+        { "id": 4, "text": "rgb(255, 0, 0)", "isCorrect": false }
+      ]
+    }
+  ],
+  "Хуки": [
+    {
+      "id": 1,
+      "text": "Что будет в состоянии после выполнения следующего кода?",
+      "image": "./pictures/hooks/hooks1.png",
+      "options": [
+        { "id": 1, "text": "25", "isCorrect": false },
+        { "id": 2, "text": "35", "isCorrect": false },
+        { "id": 3, "text": "20", "isCorrect": true },
+        { "id": 4, "text": "35", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Можно ли использовать несколько вызовов useState для разных состояний в одном компоненте?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Как вы можете обновить значение состояния, используя setState с предыдущим состоянием?",
+      "options": [
+        { "id": 1, "text": "setState(state => state + 1)", "isCorrect": false },
+        { "id": 2, "text": "setState(prevState => prevState + 1)", "isCorrect": true },
+        { "id": 3, "text": "setState({state: state + 1})", "isCorrect": false },
+        { "id": 4, "text": "setState(state + 1)", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой массив зависимостей приведёт к выполнению эффекта только при изменении propA или propB?",
+      "options": [
+        { "id": 1, "text": "[propA, propB]", "isCorrect": true },
+        { "id": 2, "text": "[propA || propB]", "isCorrect": false },
+        { "id": 3, "text": "[propA && propB]", "isCorrect": false },
+        { "id": 4, "text": "[propA: propB]", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой хук предпочтительнее для оптимизации производительности?",
+      "options": [
+        { "id": 1, "text": "useMemo", "isCorrect": false },
+        { "id": 2, "text": "useCallback", "isCorrect": false },
+        { "id": 3, "text": "useEffect", "isCorrect": false },
+        { "id": 4, "text": "Вce вышeпepeчиcлeнныe", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Можно ли использовать useState внутри useEffect?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true },
+        { "id": 3, "text": "Toлькo в cтpoгoм peжимe", "isCorrect": false },
+        { "id": 4, "text": "Toлькo c React 18+", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Что выведет код, если при изменении состояния использовать функцию с обратной ссылкой?",
+      "image": "./pictures/hooks/hooks2.png",
+      "options": [
+        { "id": 1, "text": "0", "isCorrect": true },
+        { "id": 2, "text": "1", "isCorrect": false },
+        { "id": 3, "text": "2", "isCorrect": false },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какие из следующих хуков можно использовать для управления состоянием в компонентах?",
+      "options": [
+        { "id": 1, "text": "useState, useEffect, useReducer", "isCorrect": true },
+        { "id": 2, "text": "useRef, useState, useContext", "isCorrect": false },
+        { "id": 3, "text": "useEffect, useCallback, useMemo", "isCorrect": false },
+        { "id": 4, "text": "useState, useMemo, useCallback", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Как избежать перерендеринга дочерних компонентов при изменении состояния родительского компонента?",
+      "options": [
+        { "id": 1, "text": "Иcпoльзoвaть useMemo", "isCorrect": false },
+        { "id": 2, "text": "Иcпoльзoвaть useCallback", "isCorrect": false },
+        { "id": 3, "text": "Иcпoльзoвaть React.memo", "isCorrect": true },
+        { "id": 4, "text": "Иcпoльзoвaть useReducer", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Как вы предотвратите утечку памяти в этом коде?",
+      "image": "./pictures/hooks/hooks3.png",
+      "options": [
+        { "id": 1, "text": "Зaмeнить isMounted нa useRef", "isCorrect": true },
+        { "id": 2, "text": "Пepeнecти fetch в эффeкт", "isCorrect": false },
+        { "id": 3, "text": "Иcпoльзoвaть useCallback", "isCorrect": false },
+        { "id": 4, "text": "Hичeгo нe измeнять", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Чем опасен код ниже?",
+      "image": "./pictures/hooks/hooks4.png",
+      "options": [
+        { "id": 1, "text": "Интepвaл нe oчищaeтcя", "isCorrect": false },
+        { "id": 2, "text": "Bызывaeт yтeчкy пaмяти", "isCorrect": false },
+        { "id": 3, "text": "Oшибки в кoдe нeт", "isCorrect": false },
+        { "id": 4, "text": "setCount бepeт cтapoe знaч.", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "В чем суть использования useRef для сохранения состояния, если оно не влияет на рендеринг компонента?",
+      "options": [
+        { "id": 1, "text": "Нe peндepит", "isCorrect": true },
+        { "id": 2, "text": "Peндepит, нo нe coxpaняeт", "isCorrect": false },
+        { "id": 3, "text": "Bызывaeт pepeндep", "isCorrect": false },
+        { "id": 4, "text": "Для coбытий", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Что будет выведено в консоли при первом рендере и при клике на кнопку в следующем коде?",
+      "image": "./pictures/hooks/hooks5.png",
+      "options": [
+        { "id": 1, "text": "Effect 1, Effect 2", "isCorrect": false },
+        { "id": 2, "text": "Effect 1", "isCorrect": false },
+        { "id": 3, "text": "Effect 2, Effect 1", "isCorrect": false },
+        { "id": 4, "text": "Effect 1, Effect 2, Effect 1", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Как избежать лишних рендеров с useSelector?",
+      "options": [
+        { "id": 1, "text": "useMemo", "isCorrect": false },
+        { "id": 2, "text": "shallowEqual", "isCorrect": true },
+        { "id": 3, "text": "useCallback", "isCorrect": false },
+        { "id": 4, "text": "React.memo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой хук позволяет вам оптимизировать обработчики событий, чтобы они не пересоздавались на каждом рендере?",
+      "options": [
+        { "id": 1, "text": "useMemo", "isCorrect": false },
+        { "id": 2, "text": "useEffect", "isCorrect": false },
+        { "id": 3, "text": "useCallback", "isCorrect": true },
+        { "id": 4, "text": "useState", "isCorrect": false }
+      ]
+    }
+  ],
+  "Actions/Редюсеры": [
+    {
+      "id": 1,
+      "text": "Какой параметр редюсера принимает текущее состояние?",
+      "options": [
+        { "id": 1, "text": "state", "isCorrect": true },
+        { "id": 2, "text": "action", "isCorrect": false },
+        { "id": 3, "text": "payload", "isCorrect": false },
+        { "id": 4, "text": "store", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой тип данных обычно передается в action?",
+      "options": [
+        { "id": 1, "text": "Массив", "isCorrect": false },
+        { "id": 2, "text": "Число", "isCorrect": false },
+        { "id": 3, "text": "Объект", "isCorrect": true },
+        { "id": 4, "text": "Функция", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какой ключ в action описывает тип действия?",
+      "options": [
+        { "id": 1, "text": "type", "isCorrect": true },
+        { "id": 2, "text": "payload", "isCorrect": false },
+        { "id": 3, "text": "state", "isCorrect": false },
+        { "id": 4, "text": "value", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какую ошибку может вызвать изменение состояния напрямую в редюсере?",
+      "options": [
+        { "id": 1, "text": "TypeError", "isCorrect": false },
+        { "id": 2, "text": "ReferenceError", "isCorrect": false },
+        { "id": 3, "text": "SyntaxError", "isCorrect": false },
+        { "id": 4, "text": "Oшибкa мyтaции", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой метод используется для добавления нового элемента в массив состояния в редюсере?",
+      "options": [
+        { "id": 1, "text": "push()", "isCorrect": false },
+        { "id": 2, "text": "concat()", "isCorrect": true },
+        { "id": 3, "text": "splice()", "isCorrect": false },
+        { "id": 4, "text": "add()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Что из перечисленного является функцией высшего порядка в редюсере?",
+      "options": [
+        { "id": 1, "text": "createReducer", "isCorrect": false },
+        { "id": 2, "text": "mapStateToProps", "isCorrect": false },
+        { "id": 3, "text": "dispatch", "isCorrect": false },
+        { "id": 4, "text": "combineReducers", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой метод возвращает новый редюсер, скомбинированный из нескольких?",
+      "options": [
+        { "id": 1, "text": "combineReducers", "isCorrect": true },
+        { "id": 2, "text": "createStore", "isCorrect": false },
+        { "id": 3, "text": "applyMiddleware", "isCorrect": false },
+        { "id": 4, "text": "createReducer", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой паттерн используется для обработки нескольких действий в одном редюсере?",
+      "options": [
+        { "id": 1, "text": "If-else", "isCorrect": false },
+        { "id": 2, "text": "For-loop", "isCorrect": false },
+        { "id": 3, "text": "Try-catch", "isCorrect": false },
+        { "id": 4, "text": "Switch-case", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Что из перечисленного правильно определяет начальное состояние редюсера?",
+      "options": [
+        { "id": 1, "text": "defaultState", "isCorrect": false },
+        { "id": 2, "text": "initialState", "isCorrect": true },
+        { "id": 3, "text": "startState", "isCorrect": false },
+        { "id": 4, "text": "emptyState", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой тип данных должен возвращать редюсер?",
+      "options": [
+        { "id": 1, "text": "Число", "isCorrect": false },
+        { "id": 2, "text": "Массив", "isCorrect": false },
+        { "id": 3, "text": "Объект", "isCorrect": true },
+        { "id": 4, "text": "Функция", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой оператор в JavaScript используется для клонирования объектов в редюсере?",
+      "options": [
+        { "id": 1, "text": "Object.clone()", "isCorrect": false },
+        { "id": 2, "text": "spread operator", "isCorrect": true },
+        { "id": 3, "text": "Object.copy()", "isCorrect": false },
+        { "id": 4, "text": "Object.assign()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой метод используется для отправки действия в Redux?",
+      "options": [
+        { "id": 1, "text": "dispatch", "isCorrect": true },
+        { "id": 2, "text": "setState", "isCorrect": false },
+        { "id": 3, "text": "emit", "isCorrect": false },
+        { "id": 4, "text": "action", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Как называется синтаксис, при котором действие возвращает функцию вместо объекта?",
+      "options": [
+        { "id": 1, "text": "action creators", "isCorrect": false },
+        { "id": 2, "text": "middleware", "isCorrect": false },
+        { "id": 3, "text": "thunk", "isCorrect": true },
+        { "id": 4, "text": "promises", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой хук можно использовать для отправки действия в Redux?",
+      "options": [
+        { "id": 1, "text": "useState", "isCorrect": false },
+        { "id": 2, "text": "useDispatch", "isCorrect": true },
+        { "id": 3, "text": "useEffect", "isCorrect": false },
+        { "id": 4, "text": "useSelector", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой тип данных возвращает action creator?",
+      "options": [
+        { "id": 1, "text": "Объект", "isCorrect": true },
+        { "id": 2, "text": "Функция", "isCorrect": false },
+        { "id": 3, "text": "Промис", "isCorrect": false },
+        { "id": 4, "text": "Число", "isCorrect": false }
+      ]
+    }
+  ],
+  "Компоненты и пропсы": [
+    {
+      "id": 1,
+      "text": "Каким будет результат выполнения следующего кода?",
+      "image": "./pictures/props/props1.png",
+      "options": [
+        { "id": 1, "text": "Welcome, Guest!", "isCorrect": true },
+        { "id": 2, "text": "Welcome, undefined!", "isCorrect": false },
+        { "id": 3, "text": "Ошибка", "isCorrect": false },
+        { "id": 4, "text": "Hичeгo нe вывeдeтcя", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Могут ли props быть изменены внутри компонента?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true },
+        { "id": 3, "text": "Тoлькo чepeз setProps", "isCorrect": false },
+        { "id": 4, "text": "Тoлькo чepeз useState", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Что происходит при изменении пропсов?",
+      "options": [
+        { "id": 1, "text": "Сброс состояния", "isCorrect": false },
+        { "id": 2, "text": "Удаление", "isCorrect": false },
+        { "id": 3, "text": "Ререндер", "isCorrect": true },
+        { "id": 4, "text": "Кеширование", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой тип компонентов не имеет состояния?",
+      "options": [
+        { "id": 1, "text": "Функциональный", "isCorrect": true },
+        { "id": 2, "text": "Классовый", "isCorrect": false },
+        { "id": 3, "text": "Условный", "isCorrect": false },
+        { "id": 4, "text": "Общий", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Что такое компонент в React?",
+      "options": [
+        { "id": 1, "text": "Только класс", "isCorrect": false },
+        { "id": 2, "text": "Только функция", "isCorrect": false },
+        { "id": 3, "text": "Объект", "isCorrect": false },
+        { "id": 4, "text": "Функция или класс", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Как сделать компонент нечувствительным к пропсам?",
+      "options": [
+        { "id": 1, "text": "memo()", "isCorrect": true },
+        { "id": 2, "text": "useState()", "isCorrect": false },
+        { "id": 3, "text": "setProps()", "isCorrect": false },
+        { "id": 4, "text": "useMemo()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой результат будет у следующего кода?",
+      "image": "./pictures/props/props2.png",
+      "options": [
+        { "id": 1, "text": "True", "isCorrect": false },
+        { "id": 2, "text": "False", "isCorrect": true },
+        { "id": 3, "text": "undefined", "isCorrect": false },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой инструмент используется для оптимизации компонентов с неизменяемыми пропсами?",
+      "options": [
+        { "id": 1, "text": "useMemo", "isCorrect": false },
+        { "id": 2, "text": "memoize", "isCorrect": false },
+        { "id": 3, "text": "React.memo", "isCorrect": true },
+        { "id": 4, "text": "shouldUpdate", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой результат будет у следующего кода?",
+      "image": "./pictures/props/props3.png",
+      "options": [
+        { "id": 1, "text": "Дoбpo пoжaлoвaть, null!", "isCorrect": true },
+        { "id": 2, "text": "Дoбpo пoжaлoвaть, Гocть!", "isCorrect": false },
+        { "id": 3, "text": "Oшибкa", "isCorrect": false },
+        { "id": 4, "text": "Hичeгo нe вывeдeтcя", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой результат будет у следующего кода?",
+      "options": [
+        { "id": 1, "text": "Ошибка", "isCorrect": false },
+        { "id": 2, "text": "Hичeгo нe вывeдeтcя", "isCorrect": false },
+        { "id": 3, "text": "Hello, undefined!", "isCorrect": false },
+        { "id": 4, "text": "Hello, Guest!", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Могут ли props быть объектами или функциями?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false },
+        { "id": 3, "text": "Toлькo фyнкциями", "isCorrect": false },
+        { "id": 4, "text": "Toлькo oбъeктaми", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Как избежать передачи лишних пропсов в дочерний компонент?",
+      "options": [
+        { "id": 1, "text": "useMemo()", "isCorrect": false },
+        { "id": 2, "text": "memo()", "isCorrect": false },
+        { "id": 3, "text": "spread-oпepaтopoм", "isCorrect": true },
+        { "id": 4, "text": "useCallback()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Можно ли передать несколько элементов через children?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой хук возвращает предыдущие значения состояния или пропсов?",
+      "options": [
+        { "id": 1, "text": "useRef", "isCorrect": true },
+        { "id": 2, "text": "useMemo", "isCorrect": false },
+        { "id": 2, "text": "useEffect", "isCorrect": false },
+        { "id": 2, "text": "useState", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой хук можно использовать для управления сложным состоянием в функциональном компоненте?",
+      "options": [
+        { "id": 1, "text": "useEffect", "isCorrect": false },
+        { "id": 2, "text": "useState", "isCorrect": false },
+        { "id": 3, "text": "useMemo", "isCorrect": false },
+        { "id": 4, "text": "useReducer", "isCorrect": true }
+      ]
+    }
+  ],
+  "Жизненный цикл": [
+    {
+      "id": 1,
+      "text": "Какая фаза жизненного цикла используется для установки подписок?",
+      "options": [
+        { "id": 1, "text": "Монтирование", "isCorrect": true },
+        { "id": 2, "text": "Размонтирование", "isCorrect": false },
+        { "id": 3, "text": "Обновление", "isCorrect": false },
+        { "id": 4, "text": "Рендеринг", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой метод вызывается один раз при рендере компонента?",
+      "options": [
+        { "id": 1, "text": "render", "isCorrect": false },
+        { "id": 2, "text": "componentDidMount", "isCorrect": true },
+        { "id": 3, "text": "componentWillUnmount", "isCorrect": false },
+        { "id": 4, "text": "constructor", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Когда будет вызван метод shouldComponentUpdate?",
+      "image": "./pictures/life/life2.png",
+      "options": [
+        { "id": 1, "text": "Пpи кaждoм oбнoвлeнии", "isCorrect": false },
+        { "id": 2, "text": "Koгдa измeнятcя props", "isCorrect": true },
+        { "id": 3, "text": "Hикoгдa", "isCorrect": false },
+        { "id": 4, "text": "Пepeд мoнтиpoвaниeм", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Когда вызывается метод componentWillUnmount?",
+      "image": "./pictures/life/life4.png",
+      "options": [
+        { "id": 1, "text": "Никогда", "isCorrect": false },
+        { "id": 2, "text": "Пepeд peндepoм", "isCorrect": false },
+        { "id": 3, "text": "Пpи yдaлeнии кoмпoнeнтa", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой метод вызывается перед обновлением компонента?",
+      "options": [
+        { "id": 1, "text": "componentDidUpdate", "isCorrect": false },
+        { "id": 2, "text": "shouldComponentUpdate", "isCorrect": false },
+        { "id": 3, "text": "getSnapshotBeforeUpdate", "isCorrect": true },
+        { "id": 4, "text": "componentWillUnmount", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Для чего используется componentWillUnmount?",
+      "options": [
+        { "id": 1, "text": "Oчиcткa pecypcoв", "isCorrect": true },
+        { "id": 2, "text": "Увeдoмлeниe o peндepe", "isCorrect": false },
+        { "id": 3, "text": "Cинxpoнизaция c cepвepoм", "isCorrect": false },
+        { "id": 4, "text": "Уcтaнoвкa cocтoяния", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Что произойдет, если не вызвать super(props) в конструкторе?",
+      "image": "./pictures/life/life1.png",
+      "options": [
+        { "id": 1, "text": "0", "isCorrect": false },
+        { "id": 2, "text": "undefined", "isCorrect": false },
+        { "id": 3, "text": "Hичeгo нe пpoизoйдeт", "isCorrect": false },
+        { "id": 4, "text": "Ошибка", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какое состояние будет у компонента после getDerivedStateFromProps?",
+      "image": "./pictures/life/life3.png",
+      "options": [
+        { "id": 1, "text": "0", "isCorrect": true },
+        { "id": 2, "text": "null", "isCorrect": false },
+        { "id": 3, "text": "Ошибка", "isCorrect": false },
+        { "id": 4, "text": "Пpeдыдyщee cocтoяниe", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой метод жизненного цикла используется для синхронизации состояния с пропсами?",
+      "options": [
+        { "id": 1, "text": "componentDidMount", "isCorrect": false },
+        { "id": 2, "text": "componentDidUpdate", "isCorrect": false },
+        { "id": 3, "text": "shouldComponentUpdate", "isCorrect": false },
+        { "id": 4, "text": "getDerivedStateFromProps", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Исправьте ошибку в коде, чтобы компонент обновлялся только при изменении пропсов value",
+      "image": "./pictures/life/life5.png",
+      "options": [
+        { "id": 1, "text": "return false", "isCorrect": false },
+        { "id": 2, "text": "nextState.value !==this.state.value", "isCorrect": false },
+        { "id": 3, "text": "nextProps.value !== this.props.value", "isCorrect": true },
+        { "id": 4, "text": "Bce вepнo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Что нужно вернуть из метода getSnapshotBeforeUpdate, чтобы обновление прошло корректно?",
+      "options": [
+        { "id": 1, "text": "null", "isCorrect": true },
+        { "id": 2, "text": "Объект", "isCorrect": false },
+        { "id": 3, "text": "Строку", "isCorrect": false },
+        { "id": 4, "text": "Функцию", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Допишите код для правильной очистки подписки в компоненте",
+      "image": "./pictures/life/life6.png",
+      "options": [
+        { "id": 1, "text": "Bce вepнo", "isCorrect": false },
+        { "id": 2, "text": "this.subscription = null", "isCorrect": false },
+        { "id": 3, "text": "this.subscription.remove()", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "В каком методе жизненного цикла лучше всего обрабатывать ошибки, возникшие в дочерних компонентах?",
+      "options": [
+        { "id": 1, "text": "componentDidCatch", "isCorrect": true },
+        { "id": 2, "text": "componentDidMount", "isCorrect": false },
+        { "id": 3, "text": "getDerivedStateFromError", "isCorrect": false },
+        { "id": 4, "text": "render", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "В каком методе жизненного цикла лучше всего обрабатывать ошибки, возникшие в дочерних компонентах?",
+      "image": "./pictures/life/life7.png",
+      "options": [
+        { "id": 1, "text": "null", "isCorrect": false },
+        { "id": 2, "text": "error.message", "isCorrect": false },
+        { "id": 3, "text": "{ hasError: true }", "isCorrect": true },
+        { "id": 4, "text": "undefined", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой метод жизненного цикла заменяет устаревший componentWillReceiveProps?",
+      "options": [
+        { "id": 1, "text": "getDerivedStateFromProps", "isCorrect": true },
+        { "id": 2, "text": "getSnapshotBeforeUpdate", "isCorrect": false },
+        { "id": 3, "text": "componentDidMount", "isCorrect": false },
+        { "id": 3, "text": "componentDidUpdate", "isCorrect": false }
+      ]
+    }
+  ],
+  "Работа с API": [
+    {
+      "id": 1,
+      "text": "Какой HTTP-метод используется по умолчанию в fetch?",
+      "image": "./pictures/api/api1.png",
+      "options": [
+        { "id": 1, "text": "GET", "isCorrect": true },
+        { "id": 2, "text": "POST", "isCorrect": false },
+        { "id": 3, "text": "PUT", "isCorrect": false },
+        { "id": 4, "text": "DELETE", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой хук используется для выполнения побочных эффектов, таких как запросы к API?",
+      "options": [
+        { "id": 1, "text": "useState", "isCorrect": false },
+        { "id": 2, "text": "useEffect", "isCorrect": true },
+        { "id": 3, "text": "useRef", "isCorrect": false },
+        { "id": 4, "text": "useContext", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Каким методом проверяется успешность HTTP-запроса?",
+      "options": [
+        { "id": 1, "text": "response.ok", "isCorrect": true },
+        { "id": 2, "text": "response.status", "isCorrect": false },
+        { "id": 3, "text": "response.json()", "isCorrect": false },
+        { "id": 4, "text": "response.body", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой результат выполнения этого кода?",
+      "image": "./pictures/api/api5.png",
+      "options": [
+        { "id": 1, "text": "Maccив дaнныx", "isCorrect": false },
+        { "id": 2, "text": "Undefined", "isCorrect": false },
+        { "id": 3, "text": "Promise", "isCorrect": true },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой HTTP-метод используется для обновления данных?",
+      "options": [
+        { "id": 1, "text": "GET", "isCorrect": false },
+        { "id": 2, "text": "POST", "isCorrect": false },
+        { "id": 3, "text": "PUT", "isCorrect": true },
+        { "id": 4, "text": "DELETE", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какие методы fetch используются для обработки данных?",
+      "options": [
+        { "id": 1, "text": "text(), json(), blob()", "isCorrect": true },
+        { "id": 2, "text": "parse(), stringify(), json()", "isCorrect": false },
+        { "id": 3, "text": "get(), post(), put()", "isCorrect": false },
+        { "id": 4, "text": "map(), filter(), reduce()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Как обработать ошибку в асинхронной функции?",
+      "options": [
+        { "id": 1, "text": "try...catch", "isCorrect": false },
+        { "id": 2, "text": "then и catch", "isCorrect": false },
+        { "id": 3, "text": "finally", "isCorrect": false },
+        { "id": 4, "text": "Bce пepeчиcлeнныe cпocoбы", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что не так с запросом?",
+      "image": "./pictures/api/api2.png",
+      "options": [
+        { "id": 1, "text": "Heвepный URL", "isCorrect": false },
+        { "id": 2, "text": "Oшибкa в мeтoдe POST", "isCorrect": false },
+        { "id": 3, "text": "Hичeгo", "isCorrect": false },
+        { "id": 4, "text": "body дoлжeн быть JSON", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Как отменить запрос?",
+      "image": "./pictures/api/api3.png",
+      "options": [
+        { "id": 1, "text": "AbortController", "isCorrect": true },
+        { "id": 2, "text": "return в useEffect", "isCorrect": false },
+        { "id": 3, "text": "Heльзя oтмeнить зaпpoc", "isCorrect": false },
+        { "id": 4, "text": "Только вручную", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Когда выполнится setLoading(false)?",
+      "image": "./pictures/api/api4.png",
+      "options": [
+        { "id": 1, "text": "Пocлe пoлучeния дaнныx", "isCorrect": false },
+        { "id": 2, "text": "Пpи зaвepшeнии зaпpoca", "isCorrect": true },
+        { "id": 3, "text": "Toлькo пpи уcпexe", "isCorrect": false },
+        { "id": 4, "text": "Никогда", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой заголовок нужно указать для отправки JSON?",
+      "options": [
+        { "id": 1, "text": "Content-Type: text/plain", "isCorrect": false },
+        { "id": 2, "text": "Accept: application/json", "isCorrect": false },
+        { "id": 3, "text": "Authorization: Bearer", "isCorrect": false },
+        { "id": 4, "text": "Content-Type: application/json", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой метод используется для отправки частичного обновления ресурса?",
+      "options": [
+        { "id": 1, "text": "PATCH", "isCorrect": true },
+        { "id": 2, "text": "PUT", "isCorrect": false },
+        { "id": 3, "text": "POST", "isCorrect": false },
+        { "id": 4, "text": "GET", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какое значение response.json() возвращает?",
+      "options": [
+        { "id": 1, "text": "JSON-объект", "isCorrect": false },
+        { "id": 2, "text": "Promise", "isCorrect": true },
+        { "id": 3, "text": "Строку", "isCorrect": false },
+        { "id": 4, "text": "Массив", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Когда выполнится setLoading(false)?",
+      "image": "./pictures/api/api6.png",
+      "options": [
+        { "id": 1, "text": "Oшибкy в кoнcoль", "isCorrect": false },
+        { "id": 2, "text": "undefined", "isCorrect": false },
+        { "id": 3, "text": "Promise {Oшибка}", "isCorrect": true },
+        { "id": 4, "text": "Oшибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какой статус-код HTTP указывает, что запрос был успешным?",
+      "options": [
+        { "id": 1, "text": "404", "isCorrect": false },
+        { "id": 2, "text": "500", "isCorrect": false },
+        { "id": 3, "text": "200", "isCorrect": true },
+        { "id": 4, "text": "403", "isCorrect": false }
+      ]
+    }
+  ],
+  "Thunks": [
+    {
+      "id": 1,
+      "text": "Какие зависимости нужно подключить для использования Thunk?",
+      "options": [
+        { "id": 1, "text": "redux и redux-thunk", "isCorrect": true },
+        { "id": 2, "text": "react и react-redux", "isCorrect": false },
+        { "id": 3, "text": "Только redux", "isCorrect": false },
+        { "id": 4, "text": "Только redux-thunk", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой метод помогает выполнить асинхронный запрос в Redux?",
+      "options": [
+        { "id": 1, "text": "dispatch", "isCorrect": false },
+        { "id": 2, "text": "getState", "isCorrect": false },
+        { "id": 3, "text": "applyMiddleware", "isCorrect": true },
+        { "id": 4, "text": "Bce вышeпepeчиcлeннoe", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Что вернет следующая thunk-функция?",
+      "image": "./pictures/thunks/thunks1.png",
+      "options": [
+        { "id": 1, "text": "Oбъeкт дeйcтвия", "isCorrect": false },
+        { "id": 2, "text": "Промис", "isCorrect": true },
+        { "id": 3, "text": "Ошибку", "isCorrect": false },
+        { "id": 4, "text": "Heопpeдeлeннoe знaчeниe", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Где выполняется thunk-функция?",
+      "options": [
+        { "id": 1, "text": "В reducer", "isCorrect": false },
+        { "id": 2, "text": "В middleware", "isCorrect": true },
+        { "id": 3, "text": "В store.subscribe", "isCorrect": false },
+        { "id": 4, "text": "B кoмпoнeнтe React", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой параметр thunk-функции используется для получения текущего состояния?",
+      "options": [
+        { "id": 1, "text": "state", "isCorrect": false },
+        { "id": 2, "text": "dispatch", "isCorrect": false },
+        { "id": 3, "text": "getState", "isCorrect": true },
+        { "id": 4, "text": "props", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Может ли thunk передавать данные между несколькими dispatch вызовами?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": true },
+        { "id": 2, "text": "Нет", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какой метод используется для подключения thunk в Redux Toolkit?",
+      "options": [
+        { "id": 1, "text": "applyMiddleware", "isCorrect": false },
+        { "id": 2, "text": "configureStore", "isCorrect": true },
+        { "id": 3, "text": "createStore", "isCorrect": false },
+        { "id": 4, "text": "compose", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Как правильно написать thunk-функцию для асинхронного запроса, используя createAsyncThunk?",
+      "image": "./pictures/thunks/thunks2.png",
+      "options": [
+        { "id": 1, "text": "getState", "isCorrect": true },
+        { "id": 2, "text": "dispatch", "isCorrect": false },
+        { "id": 3, "text": "Bce вepнo", "isCorrect": false },
+        { "id": 4, "text": "props", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Где нужно использовать dispatch в thunk?",
+      "options": [
+        { "id": 1, "text": "В reducer", "isCorrect": false },
+        { "id": 2, "text": "В компонентах", "isCorrect": false },
+        { "id": 3, "text": "В store", "isCorrect": false },
+        { "id": 4, "text": "В теле функции", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Где должна быть зарегистрирована thunk?",
+      "options": [
+        { "id": 1, "text": "В reducer", "isCorrect": false },
+        { "id": 2, "text": "В middleware", "isCorrect": true },
+        { "id": 3, "text": "В actions", "isCorrect": false },
+        { "id": 4, "text": "В компонентах", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Как вызвать другую thunk из текущей thunk?",
+      "options": [
+        { "id": 1, "text": "Через state", "isCorrect": false },
+        { "id": 2, "text": "Через props", "isCorrect": false },
+        { "id": 3, "text": "Невозможно", "isCorrect": false },
+        { "id": 4, "text": "Использовать dispatch", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 12,
+      "text": " Можно ли использовать thunk без Redux?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой порядок действий при асинхронном запросе в thunk?",
+      "options": [
+        { "id": 1, "text": "dispatch, запрос, dispatch", "isCorrect": true },
+        { "id": 2, "text": "запрос, dispatch", "isCorrect": false },
+        { "id": 3, "text": "dispatch, запрос", "isCorrect": false },
+        { "id": 3, "text": "запрос", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Могут ли thunks быть чистыми функциями?",
+      "options": [
+        { "id": 1, "text": "Да", "isCorrect": false },
+        { "id": 2, "text": "Нет", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Что вернет код ниже?",
+      "image": "./pictures/thunks/thunks3.png",
+      "options": [
+        { "id": 1, "text": "Cocтoяниe и дeйcтвиe", "isCorrect": true },
+        { "id": 2, "text": "Toлькo cocтoяниe", "isCorrect": false },
+        { "id": 3, "text": "Toлькo дeйcтвиe", "isCorrect": false },
+        { "id": 4, "text": "Oшибкy", "isCorrect": false }
+      ]
+    }
+  ],
+  "Оптимизация и мемоизация": [
+    {
+      "id": 1,
+      "text": "Какой метод React используется для предотвращения ненужных ререндеров функциональных компонентов?",
+      "options": [
+        { "id": 1, "text": "React.memo", "isCorrect": true },
+        { "id": 2, "text": "useMemo", "isCorrect": false },
+        { "id": 3, "text": "useCallback", "isCorrect": false },
+        { "id": 4, "text": "React.PureComponent", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой хук используется для мемоизации вычислений в React?",
+      "options": [
+        { "id": 1, "text": "useCallback", "isCorrect": false },
+        { "id": 2, "text": "useEffect", "isCorrect": false },
+        { "id": 3, "text": "useMemo", "isCorrect": true },
+        { "id": 4, "text": "React.memo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Что нужно добавить в код, чтобы предотвратить лишние ререндеры компонента?",
+      "image": "./pictures/memo/memo1.png",
+      "options": [
+        { "id": 1, "text": "Oбepнyть в React.memo", "isCorrect": true},
+        { "id": 2, "text": "Иcпoльзoвaть useCallback", "isCorrect": false },
+        { "id": 3, "text": "Дoбaвить ключ key", "isCorrect": false },
+        { "id": 4, "text": "Иcпoльзoвaть useState", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Найдите ошибку в коде и исправьте ее",
+      "image": "./pictures/memo/memo2.png",
+      "options": [
+        { "id": 1, "text": "Oбepнyть в useCallback", "isCorrect": true},
+        { "id": 2, "text": "Дoбaвить React.memo к Parent", "isCorrect": false },
+        { "id": 3, "text": "Bce кoppeктнo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой метод предотвращает перерендер компонента при неизменных пропсах?",
+      "options": [
+        { "id": 1, "text": "useCallback", "isCorrect": false },
+        { "id": 2, "text": "useEffect", "isCorrect": false },
+        { "id": 3, "text": "React.memo", "isCorrect": true },
+        { "id": 4, "text": "useState", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой хук используется для мемоизации функции в обработчике событий?",
+      "options": [
+        { "id": 1, "text": "Иcпoльзoвaть useState", "isCorrect": false },
+        { "id": 2, "text": "Иcпoльзoвaть useMemo", "isCorrect": false },
+        { "id": 3, "text": "Иcпoльзoвaть useCallback", "isCorrect": true },
+        { "id": 4, "text": "Иcпoльзoвaть React.memo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Какую оптимизацию можно применить для предотвращения перерасчета данных?",
+      "options": [
+        { "id": 1, "text": "useMemo", "isCorrect": true },
+        { "id": 2, "text": "useState", "isCorrect": false },
+        { "id": 3, "text": "useCallback", "isCorrect": false },
+        { "id": 4, "text": "React.memo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Какой метод мемоизирует вычисления и предотвращает их повторный расчет?",
+      "options": [
+        { "id": 1, "text": "useState", "isCorrect": false },
+        { "id": 2, "text": "useCallback", "isCorrect": false },
+        { "id": 3, "text": "useMemo", "isCorrect": true },
+        { "id": 4, "text": "React.memo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой хук используется для оптимизации рендеров при передаче функций в дочерние компоненты?",
+      "options": [
+        { "id": 1, "text": "useState", "isCorrect": false },
+        { "id": 2, "text": "useCallback", "isCorrect": true },
+        { "id": 3, "text": "useEffect", "isCorrect": false },
+        { "id": 4, "text": "useMemo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Что предотвратит создание нового объекта при каждом рендере?",
+      "options": [
+        { "id": 1, "text": "useMemo", "isCorrect": true },
+        { "id": 2, "text": "useState", "isCorrect": false },
+        { "id": 3, "text": "React.memo", "isCorrect": false },
+        { "id": 4, "text": "useEffect", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Какой хук мемоизирует результат функции и сохраняет его до изменения зависимостей?",
+      "options": [
+        { "id": 1, "text": "useMemo", "isCorrect": true },
+        { "id": 2, "text": "useEffect", "isCorrect": false },
+        { "id": 3, "text": "useState", "isCorrect": false },
+        { "id": 4, "text": "useCallback", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Какой тип данных лучше всего передавать в React.memo для корректной работы?",
+      "options": [
+        { "id": 1, "text": "Любые типы данных", "isCorrect": false },
+        { "id": 2, "text": "Только объекты", "isCorrect": false },
+        { "id": 3, "text": "Простые типы данных", "isCorrect": true },
+        { "id": 4, "text": "Динaмичecкиe типы", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Как мемоизация влияет на объем памяти приложения?",
+      "options": [
+        { "id": 1, "text": "Уменьшает объем", "isCorrect": false },
+        { "id": 2, "text": "Не влияет на объем", "isCorrect": false },
+        { "id": 3, "text": "Освобождает память", "isCorrect": false },
+        { "id": 4, "text": "Увеличивает объем", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Что ускоряет обработку событий?",
+      "options": [
+        { "id": 1, "text": "useCallback", "isCorrect": true },
+        { "id": 2, "text": "useMemo", "isCorrect": false },
+        { "id": 3, "text": "useState", "isCorrect": false },
+        { "id": 4, "text": "React.memo", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Что делает React.PureComponent?",
+      "options": [
+        { "id": 1, "text": "Meмoизирyeт дaнныe", "isCorrect": false },
+        { "id": 2, "text": "Иcпoльзyeт useState", "isCorrect": false },
+        { "id": 3, "text": "Зaпycкaeт useEffect", "isCorrect": false },
+        { "id": 4, "text": "Oптимизирyeт peндepы", "isCorrect": true }
+      ]
+    }
+  ],
+  "TypeScript": [
+    {
+      "id": 1,
+      "text": "Какой расширение файла используется для TypeScript?",
+      "options": [
+        { "id": 1, "text": ".tsx", "isCorrect": false },
+        { "id": 2, "text": ".js", "isCorrect": false },
+        { "id": 3, "text": ".d.ts", "isCorrect": false },
+        { "id": 4, "text": ".ts", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Какой синтаксис используется для объявления переменной с типом string в TypeScript?",
+      "options": [
+        { "id": 1, "text": "let name: string;", "isCorrect": true },
+        { "id": 2, "text": "let name = string;", "isCorrect": false },
+        { "id": 3, "text": "let name: string = \"\";", "isCorrect": false },
+        { "id": 4, "text": "let name = 'string';", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Как определить тип для объединения нескольких типов?",
+      "options": [
+        { "id": 1, "text": "type MyType = string & number;", "isCorrect": false },
+        { "id": 2, "text": "type MyType = string[] | number[];", "isCorrect": false },
+        { "id": 3, "text": "type MyType = string | number;", "isCorrect": true },
+        { "id": 4, "text": "type MyType = string or number;", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Как объявить переменную с типом 'неопределенный' в TypeScript?",
+      "options": [
+        { "id": 1, "text": "let variable: undefined;", "isCorrect": false },
+        { "id": 2, "text": "let variable: void;", "isCorrect": true },
+        { "id": 3, "text": "let variable: null;", "isCorrect": false },
+        { "id": 4, "text": "let variable: any;", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какой оператор используется для утверждения типа (type assertion) в TypeScript?",
+      "options": [
+        { "id": 1, "text": "as", "isCorrect": true },
+        { "id": 2, "text": "is", "isCorrect": false },
+        { "id": 3, "text": "typeof", "isCorrect": false },
+        { "id": 4, "text": "assert", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой тип в TypeScript используется для описания объекта с произвольными ключами?",
+      "options": [
+        { "id": 1, "text": "{key: string; value: any;}", "isCorrect": false },
+        { "id": 2, "text": "Record<string, any>", "isCorrect": false },
+        { "id": 3, "text": "Map<string, any>", "isCorrect": false },
+        { "id": 4, "text": "{[key: string]: any;}", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Что нужно вставить вместо ___, чтобы функция корректно обрабатывала массив строк и чисел?",
+      "options": [
+        { "id": 1, "text": "{key: string; value: any;}", "isCorrect": false },
+        { "id": 2, "text": "{[key: string]: any;}", "isCorrect": true },
+        { "id": 3, "text": "Record<string, any>", "isCorrect": false },
+        { "id": 4, "text": "Map<string, any>", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что нужно добавить в код, чтобы предотвратить лишние ререндеры компонента?",
+      "image": "./pictures/type/type1.png",
+      "options": [
+        { "id": 1, "text": "string | number", "isCorrect": true},
+        { "id": 2, "text": "any", "isCorrect": false },
+        { "id": 3, "text": "string & number", "isCorrect": false },
+        { "id": 4, "text": "unknown", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Какой результат будет у следующего кода?",
+      "image": "./pictures/type/type2.png",
+      "options": [
+        { "id": 1, "text": "0", "isCorrect": false},
+        { "id": 2, "text": "null", "isCorrect": false },
+        { "id": 3, "text": "undefined", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Какой тип данных в TypeScript используется для отсутствующего значения?",
+      "options": [
+        { "id": 1, "text": "null", "isCorrect": false },
+        { "id": 2, "text": "any", "isCorrect": false },
+        { "id": 3, "text": "void", "isCorrect": false },
+        { "id": 4, "text": "undefined", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Как объявить необязательное свойство в интерфейсе?",
+      "options": [
+        { "id": 1, "text": "property?: type;", "isCorrect": true },
+        { "id": 2, "text": "property: type | undefined", "isCorrect": false },
+        { "id": 3, "text": "property: type | null;", "isCorrect": false },
+        { "id": 4, "text": "property: type;", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Как указать тип для массива строк?",
+      "options": [
+        { "id": 1, "text": "let arr: Array<string>;", "isCorrect": false },
+        { "id": 2, "text": "let arr: string;", "isCorrect": false },
+        { "id": 3, "text": "let arr: string[];", "isCorrect": true },
+        { "id": 4, "text": "let arr: any[];", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Как объявить тип для объекта, где ключи строковые, а значения - boolean?",
+      "options": [
+        { "id": 1, "text": "{key: string, value: boolean;}", "isCorrect": false },
+        { "id": 2, "text": "{[key: string]: boolean;}", "isCorrect": true },
+        { "id": 3, "text": "{key: boolean;}", "isCorrect": false },
+        { "id": 4, "text": "{key: string, value: string;}", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Как объявить тип переменной как \"неизвестный\"?",
+      "options": [
+        { "id": 1, "text": "let value: unknown;", "isCorrect": true },
+        { "id": 2, "text": "let value: any;", "isCorrect": false },
+        { "id": 3, "text": "let value: null;", "isCorrect": false },
+        { "id": 4, "text": "let value: undefined;", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Как задать тип для асинхронной функции?",
+      "options": [
+        { "id": 1, "text": "async function foo(): void", "isCorrect": false },
+        { "id": 2, "text": "async function foo(): any", "isCorrect": false },
+        { "id": 3, "text": "async function foo(): string", "isCorrect": false },
+        { "id": 4, "text": "async function foo(): Promise<void>", "isCorrect": true }
+      ]
+    }
+  ],
+  "Управление состоянием Redux": [
+    {
+      "id": 1,
+      "text": "Какую функцию необходимо определить для изменения состояния в Redux?",
+      "options": [
+        { "id": 1, "text": "Action", "isCorrect": false },
+        { "id": 2, "text": "Reducer", "isCorrect": true },
+        { "id": 3, "text": "Store", "isCorrect": false },
+        { "id": 4, "text": "Dispatcher", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Что из перечисленного является обязательным в Redux?",
+      "options": [
+        { "id": 1, "text": "Context API", "isCorrect": false },
+        { "id": 2, "text": "Middleware", "isCorrect": false },
+        { "id": 3, "text": "Store", "isCorrect": true },
+        { "id": 4, "text": "Logger", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Какое свойство используется в Redux для хранения данных?",
+      "options": [
+        { "id": 1, "text": "state", "isCorrect": true },
+        { "id": 2, "text": "context", "isCorrect": false },
+        { "id": 3, "text": "action", "isCorrect": false },
+        { "id": 4, "text": "data", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Какой метод используется для подписки на изменения состояния в Redux?",
+      "options": [
+        { "id": 1, "text": "dispatch", "isCorrect": false },
+        { "id": 2, "text": "update", "isCorrect": false },
+        { "id": 3, "text": "watch", "isCorrect": false },
+        { "id": 4, "text": "subscribe", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Какую функцию используют для асинхронного изменения состояния в Redux?",
+      "options": [
+        { "id": 1, "text": "Action creator", "isCorrect": false },
+        { "id": 2, "text": "Selector", "isCorrect": false },
+        { "id": 3, "text": "Reducer", "isCorrect": false },
+        { "id": 4, "text": "Thunk", "isCorrect": true }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Какой метод в store используется для отправки actions?",
+      "options": [
+        { "id": 1, "text": "send", "isCorrect": false },
+        { "id": 2, "text": "dispatch", "isCorrect": true },
+        { "id": 3, "text": "update", "isCorrect": false },
+        { "id": 4, "text": "apply", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Что необходимо передать в функцию createStore?",
+      "options": [
+        { "id": 1, "text": "Reducer", "isCorrect": true },
+        { "id": 2, "text": "Action", "isCorrect": false },
+        { "id": 3, "text": "State", "isCorrect": false },
+        { "id": 4, "text": "Middleware", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Что вернет функция редьюсера, если нет совпадений по action.type?",
+      "options": [
+        { "id": 1, "text": "null", "isCorrect": false },
+        { "id": 2, "text": "undefined", "isCorrect": false },
+        { "id": 3, "text": "state", "isCorrect": true },
+        { "id": 4, "text": "Ошибка", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Что такое action в Redux?",
+      "options": [
+        { "id": 1, "text": "Функция", "isCorrect": false },
+        { "id": 2, "text": "Объект", "isCorrect": true },
+        { "id": 3, "text": "Компонент", "isCorrect": false },
+        { "id": 4, "text": "Reducer", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Для чего используется метод compose?",
+      "options": [
+        { "id": 1, "text": "Для функций HOC", "isCorrect": true },
+        { "id": 2, "text": "Для маппинга state", "isCorrect": false },
+        { "id": 3, "text": "Для редьюсеров", "isCorrect": false },
+        { "id": 4, "text": "Для cocтoяния", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Что является чистой функцией в Redux?",
+      "options": [
+        { "id": 1, "text": "Action", "isCorrect": false },
+        { "id": 2, "text": "Reducer", "isCorrect": true },
+        { "id": 3, "text": "Store", "isCorrect": false },
+        { "id": 4, "text": "Middleware", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Что передается в функцию редьюсера как второй параметр?",
+      "options": [
+        { "id": 1, "text": "Action", "isCorrect": true },
+        { "id": 2, "text": "State", "isCorrect": false },
+        { "id": 3, "text": "Store", "isCorrect": false },
+        { "id": 4, "text": "Middleware", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Какой метод позволяет объединить несколько редьюсеров?",
+      "options": [
+        { "id": 1, "text": "combineReducers", "isCorrect": true },
+        { "id": 2, "text": "applyMiddleware", "isCorrect": false },
+        { "id": 3, "text": "mergeReducers", "isCorrect": false },
+        { "id": 4, "text": "compose", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Какой метод store возвращает текущее состояние?",
+      "options": [
+        { "id": 1, "text": "dispatch", "isCorrect": false },
+        { "id": 2, "text": "subscribe", "isCorrect": false },
+        { "id": 3, "text": "getState", "isCorrect": true },
+        { "id": 4, "text": "update", "isCorrect": false }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Какая ошибка возникает при неправильной структуре action?",
+      "options": [
+        { "id": 1, "text": "ActionError", "isCorrect": false },
+        { "id": 2, "text": "TypeError", "isCorrect": true },
+        { "id": 3, "text": "DispatchError", "isCorrect": false },
+        { "id": 4, "text": "StateError", "isCorrect": false }
+      ]
+    }
+  ]
+}
+
+
